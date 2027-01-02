@@ -1,0 +1,2045 @@
+AgeBucket,ComplaintKey,AgencyKey,Borough,OpenRequests,AgeDaysSum,AgeBucketSort
+0-7 days,1,DSNY,Bronx,1,3,1
+0-7 days,1,DSNY,Brooklyn,2,5,1
+0-7 days,1,DSNY,Manhattan,4,9,1
+0-7 days,2,DSNY,Bronx,28,60,1
+0-7 days,2,DSNY,Brooklyn,54,130,1
+0-7 days,2,DSNY,Manhattan,7,16,1
+0-7 days,2,DSNY,Queens,54,108,1
+0-7 days,2,DSNY,Staten Island,6,13,1
+0-7 days,4,DEP,Bronx,1,2,1
+0-7 days,4,DEP,Brooklyn,19,62,1
+0-7 days,4,DEP,Manhattan,32,80,1
+0-7 days,4,DEP,Queens,10,48,1
+0-7 days,4,DEP,Staten Island,5,18,1
+0-7 days,5,DOHMH,Brooklyn,1,7,1
+0-7 days,6,DPR,Brooklyn,9,40,1
+0-7 days,6,DPR,Manhattan,6,21,1
+0-7 days,6,DPR,Queens,2,7,1
+0-7 days,7,NYPD,Queens,1,1,1
+0-7 days,8,HPD,Bronx,227,820,1
+0-7 days,8,HPD,Brooklyn,163,578,1
+0-7 days,8,HPD,Manhattan,83,301,1
+0-7 days,8,HPD,Queens,43,165,1
+0-7 days,8,HPD,Staten Island,5,15,1
+0-7 days,9,DOHMH,Bronx,3,8,1
+0-7 days,9,DOHMH,Brooklyn,2,4,1
+0-7 days,9,DOHMH,Manhattan,2,10,1
+0-7 days,9,DOHMH,Queens,2,11,1
+0-7 days,10,DOHMH,Bronx,1,2,1
+0-7 days,10,DOHMH,Brooklyn,1,2,1
+0-7 days,10,DOHMH,Manhattan,1,3,1
+0-7 days,10,DOHMH,Queens,5,20,1
+0-7 days,12,DOB,Bronx,1,1,1
+0-7 days,13,DOT,Brooklyn,3,13,1
+0-7 days,13,DOT,Manhattan,2,9,1
+0-7 days,13,DOT,Queens,1,3,1
+0-7 days,15,NYPD,Bronx,6,6,1
+0-7 days,15,NYPD,Brooklyn,5,5,1
+0-7 days,15,NYPD,Queens,18,18,1
+0-7 days,16,DOB,Bronx,19,70,1
+0-7 days,16,DOB,Brooklyn,25,106,1
+0-7 days,16,DOB,Manhattan,29,92,1
+0-7 days,16,DOB,Queens,10,42,1
+0-7 days,16,DOB,Staten Island,1,4,1
+0-7 days,17,DOB,Bronx,1,3,1
+0-7 days,17,DOB,Manhattan,1,3,1
+0-7 days,18,DOT,Brooklyn,12,51,1
+0-7 days,18,DOT,Manhattan,9,49,1
+0-7 days,18,DOT,Queens,1,6,1
+0-7 days,19,DOT,Bronx,3,9,1
+0-7 days,19,DOT,Brooklyn,5,18,1
+0-7 days,19,DOT,Manhattan,17,51,1
+0-7 days,19,DOT,Queens,6,13,1
+0-7 days,21,DOHMH,Manhattan,1,4,1
+0-7 days,24,DOB,Bronx,37,134,1
+0-7 days,24,DOB,Brooklyn,62,223,1
+0-7 days,24,DOB,Manhattan,19,89,1
+0-7 days,24,DOB,Queens,194,927,1
+0-7 days,24,DOB,Staten Island,29,122,1
+0-7 days,25,DOT,Bronx,1,3,1
+0-7 days,25,DOT,Brooklyn,5,14,1
+0-7 days,25,DOT,Manhattan,1,2,1
+0-7 days,25,DOT,Queens,2,8,1
+0-7 days,25,DOT,Staten Island,1,5,1
+0-7 days,28,OOS,Bronx,18,59,1
+0-7 days,28,OOS,Brooklyn,28,81,1
+0-7 days,28,OOS,Manhattan,11,54,1
+0-7 days,28,OOS,Queens,3,10,1
+0-7 days,28,OOS,Staten Island,1,2,1
+0-7 days,30,DSNY,Brooklyn,4,12,1
+0-7 days,30,DSNY,Manhattan,1,1,1
+0-7 days,31,DOHMH,Bronx,2,8,1
+0-7 days,31,DOHMH,Brooklyn,5,16,1
+0-7 days,31,DOHMH,Manhattan,6,21,1
+0-7 days,31,DOHMH,Queens,1,3,1
+0-7 days,31,DOHMH,Staten Island,1,6,1
+0-7 days,33,DCWP,Bronx,27,94,1
+0-7 days,33,DCWP,Brooklyn,70,250,1
+0-7 days,33,DCWP,Manhattan,118,445,1
+0-7 days,33,DCWP,Queens,70,237,1
+0-7 days,33,DCWP,Staten Island,10,27,1
+0-7 days,33,DCWP,Unspecified,4,12,1
+0-7 days,36,DOT,Bronx,9,33,1
+0-7 days,36,DOT,Brooklyn,43,145,1
+0-7 days,36,DOT,Manhattan,12,41,1
+0-7 days,36,DOT,Queens,31,99,1
+0-7 days,36,DOT,Staten Island,3,10,1
+0-7 days,37,DPR,Bronx,24,108,1
+0-7 days,37,DPR,Brooklyn,120,410,1
+0-7 days,37,DPR,Manhattan,8,25,1
+0-7 days,37,DPR,Queens,135,492,1
+0-7 days,37,DPR,Staten Island,29,98,1
+0-7 days,37,DPR,Unspecified,2,6,1
+0-7 days,38,DOHMH,Bronx,1,1,1
+0-7 days,39,DSNY,Bronx,6,9,1
+0-7 days,39,DSNY,Brooklyn,5,9,1
+0-7 days,39,DSNY,Manhattan,4,11,1
+0-7 days,39,DSNY,Queens,13,22,1
+0-7 days,39,DSNY,Staten Island,8,19,1
+0-7 days,40,DPR,Bronx,3,11,1
+0-7 days,40,DPR,Brooklyn,15,59,1
+0-7 days,40,DPR,Manhattan,1,5,1
+0-7 days,40,DPR,Queens,44,192,1
+0-7 days,40,DPR,Staten Island,7,28,1
+0-7 days,46,DSNY,Bronx,106,307,1
+0-7 days,46,DSNY,Brooklyn,82,207,1
+0-7 days,46,DSNY,Manhattan,61,140,1
+0-7 days,46,DSNY,Queens,86,202,1
+0-7 days,46,DSNY,Staten Island,29,77,1
+0-7 days,48,HPD,Bronx,398,1394,1
+0-7 days,48,HPD,Brooklyn,355,1331,1
+0-7 days,48,HPD,Manhattan,195,726,1
+0-7 days,48,HPD,Queens,119,484,1
+0-7 days,48,HPD,Staten Island,14,65,1
+0-7 days,49,NYPD,Brooklyn,2,2,1
+0-7 days,50,DOHMH,Brooklyn,2,7,1
+0-7 days,50,DOHMH,Queens,2,12,1
+0-7 days,51,NYPD,Brooklyn,1,1,1
+0-7 days,51,NYPD,Staten Island,1,1,1
+0-7 days,54,DSNY,Bronx,1,3,1
+0-7 days,54,DSNY,Manhattan,3,12,1
+0-7 days,54,DSNY,Staten Island,2,5,1
+0-7 days,55,DOT,Bronx,1,2,1
+0-7 days,56,HPD,Bronx,217,765,1
+0-7 days,56,HPD,Brooklyn,186,704,1
+0-7 days,56,HPD,Manhattan,123,472,1
+0-7 days,56,HPD,Queens,79,299,1
+0-7 days,56,HPD,Staten Island,14,52,1
+0-7 days,57,DOB,Bronx,3,14,1
+0-7 days,57,DOB,Brooklyn,7,34,1
+0-7 days,57,DOB,Manhattan,8,29,1
+0-7 days,57,DOB,Queens,6,25,1
+0-7 days,57,DOB,Staten Island,1,2,1
+0-7 days,58,DOB,Bronx,104,394,1
+0-7 days,58,DOB,Brooklyn,58,236,1
+0-7 days,58,DOB,Manhattan,69,273,1
+0-7 days,58,DOB,Queens,36,141,1
+0-7 days,58,DOB,Staten Island,5,15,1
+0-7 days,58,HPD,Bronx,29,105,1
+0-7 days,58,HPD,Brooklyn,9,33,1
+0-7 days,58,HPD,Manhattan,5,11,1
+0-7 days,58,HPD,Queens,13,49,1
+0-7 days,59,DOB,Bronx,5,26,1
+0-7 days,59,DOB,Brooklyn,13,60,1
+0-7 days,59,DOB,Manhattan,8,29,1
+0-7 days,59,DOB,Queens,4,15,1
+0-7 days,59,DOB,Staten Island,1,6,1
+0-7 days,60,DHS,Brooklyn,1,1,1
+0-7 days,60,DHS,Manhattan,26,26,1
+0-7 days,60,DHS,Queens,2,2,1
+0-7 days,61,DOT,Unspecified,2,5,1
+0-7 days,62,DOT,Unspecified,6,14,1
+0-7 days,63,TLC,Brooklyn,1,3,1
+0-7 days,64,HPD,Bronx,181,651,1
+0-7 days,64,HPD,Brooklyn,171,673,1
+0-7 days,64,HPD,Manhattan,116,454,1
+0-7 days,64,HPD,Queens,51,200,1
+0-7 days,64,HPD,Staten Island,15,60,1
+0-7 days,65,DOHMH,Bronx,28,116,1
+0-7 days,65,DOHMH,Brooklyn,56,207,1
+0-7 days,65,DOHMH,Manhattan,104,413,1
+0-7 days,65,DOHMH,Queens,68,274,1
+0-7 days,65,DOHMH,Staten Island,23,116,1
+0-7 days,65,DOHMH,Unspecified,3,10,1
+0-7 days,66,DOHMH,Bronx,5,12,1
+0-7 days,66,DOHMH,Brooklyn,8,21,1
+0-7 days,66,DOHMH,Manhattan,19,62,1
+0-7 days,66,DOHMH,Queens,7,16,1
+0-7 days,66,DOHMH,Unspecified,1,6,1
+0-7 days,67,TLC,Bronx,11,46,1
+0-7 days,67,TLC,Brooklyn,51,192,1
+0-7 days,67,TLC,Manhattan,73,248,1
+0-7 days,67,TLC,Queens,28,124,1
+0-7 days,67,TLC,Staten Island,1,5,1
+0-7 days,67,TLC,Unspecified,6,17,1
+0-7 days,68,TLC,Brooklyn,12,27,1
+0-7 days,68,TLC,Manhattan,2,9,1
+0-7 days,68,TLC,Queens,9,36,1
+0-7 days,70,HPD,Bronx,257,924,1
+0-7 days,70,HPD,Brooklyn,175,702,1
+0-7 days,70,HPD,Manhattan,146,554,1
+0-7 days,70,HPD,Queens,208,916,1
+0-7 days,70,HPD,Staten Island,11,32,1
+0-7 days,71,DOB,Bronx,20,53,1
+0-7 days,71,DOB,Brooklyn,125,425,1
+0-7 days,71,DOB,Manhattan,57,181,1
+0-7 days,71,DOB,Queens,73,259,1
+0-7 days,71,DOB,Staten Island,26,105,1
+0-7 days,72,DSNY,Bronx,8,25,1
+0-7 days,72,DSNY,Brooklyn,30,101,1
+0-7 days,72,DSNY,Manhattan,44,175,1
+0-7 days,72,DSNY,Queens,20,87,1
+0-7 days,72,DSNY,Staten Island,5,13,1
+0-7 days,73,DEP,Bronx,1,3,1
+0-7 days,73,DEP,Brooklyn,3,11,1
+0-7 days,73,DEP,Queens,2,8,1
+0-7 days,74,TLC,Brooklyn,1,3,1
+0-7 days,75,TLC,Manhattan,1,5,1
+0-7 days,77,DEP,Bronx,4,13,1
+0-7 days,77,DEP,Brooklyn,8,32,1
+0-7 days,77,DEP,Manhattan,6,22,1
+0-7 days,77,DEP,Queens,5,18,1
+0-7 days,77,DEP,Staten Island,4,17,1
+0-7 days,79,HPD,Bronx,1353,3200,1
+0-7 days,79,HPD,Brooklyn,1030,2432,1
+0-7 days,79,HPD,Manhattan,901,2204,1
+0-7 days,79,HPD,Queens,601,1621,1
+0-7 days,79,HPD,Staten Island,69,233,1
+0-7 days,80,DOT,Bronx,5,19,1
+0-7 days,80,DOT,Brooklyn,4,21,1
+0-7 days,80,DOT,Manhattan,5,8,1
+0-7 days,80,DOT,Queens,17,38,1
+0-7 days,80,DOT,Staten Island,2,5,1
+0-7 days,80,DSNY,Bronx,4,16,1
+0-7 days,80,DSNY,Manhattan,1,2,1
+0-7 days,80,DSNY,Queens,1,6,1
+0-7 days,80,DSNY,Staten Island,5,23,1
+0-7 days,81,DOT,Bronx,2,11,1
+0-7 days,81,DOT,Brooklyn,1,3,1
+0-7 days,81,DOT,Queens,1,6,1
+0-7 days,82,DOT,Queens,2,13,1
+0-7 days,84,DHS,Bronx,2,11,1
+0-7 days,84,DHS,Brooklyn,13,24,1
+0-7 days,84,DHS,Manhattan,30,98,1
+0-7 days,84,DHS,Queens,1,1,1
+0-7 days,85,DOHMH,Bronx,1,2,1
+0-7 days,85,DOHMH,Manhattan,2,8,1
+0-7 days,85,DOHMH,Queens,3,14,1
+0-7 days,86,DOHMH,Manhattan,2,8,1
+0-7 days,87,DSNY,Bronx,53,148,1
+0-7 days,87,DSNY,Brooklyn,62,151,1
+0-7 days,87,DSNY,Manhattan,24,48,1
+0-7 days,87,DSNY,Queens,62,148,1
+0-7 days,87,DSNY,Staten Island,11,30,1
+0-7 days,88,NYPD,Brooklyn,12,12,1
+0-7 days,88,NYPD,Manhattan,3,3,1
+0-7 days,88,NYPD,Queens,9,9,1
+0-7 days,88,NYPD,Staten Island,3,3,1
+0-7 days,89,NYPD,Bronx,12,12,1
+0-7 days,89,NYPD,Brooklyn,15,15,1
+0-7 days,89,NYPD,Manhattan,7,7,1
+0-7 days,89,NYPD,Queens,42,42,1
+0-7 days,90,DSNY,Bronx,3,5,1
+0-7 days,90,DSNY,Brooklyn,7,21,1
+0-7 days,90,DSNY,Manhattan,1,1,1
+0-7 days,90,DSNY,Queens,13,36,1
+0-7 days,90,DSNY,Staten Island,2,9,1
+0-7 days,91,DPR,Bronx,2,8,1
+0-7 days,91,DPR,Brooklyn,17,59,1
+0-7 days,91,DPR,Manhattan,3,11,1
+0-7 days,91,DPR,Queens,16,47,1
+0-7 days,91,DPR,Staten Island,1,1,1
+0-7 days,93,DOHMH,Bronx,12,21,1
+0-7 days,93,DOHMH,Brooklyn,14,31,1
+0-7 days,93,DOHMH,Manhattan,10,14,1
+0-7 days,93,DOHMH,Queens,13,24,1
+0-7 days,93,DOHMH,Staten Island,1,5,1
+0-7 days,94,DOHMH,Bronx,5,17,1
+0-7 days,94,DOHMH,Brooklyn,4,19,1
+0-7 days,94,DOHMH,Manhattan,2,9,1
+0-7 days,94,DOHMH,Queens,2,10,1
+0-7 days,94,DOHMH,Staten Island,1,7,1
+0-7 days,95,DEP,Brooklyn,1,1,1
+0-7 days,95,DEP,Queens,1,4,1
+0-7 days,96,DSNY,Manhattan,1,1,1
+0-7 days,97,DOB,Brooklyn,2,9,1
+0-7 days,97,DOB,Manhattan,3,13,1
+0-7 days,97,DOB,Queens,1,3,1
+0-7 days,97,DOB,Staten Island,1,3,1
+0-7 days,98,DEP,Bronx,11,45,1
+0-7 days,98,DEP,Brooklyn,83,309,1
+0-7 days,98,DEP,Manhattan,79,301,1
+0-7 days,98,DEP,Queens,68,298,1
+0-7 days,98,DEP,Staten Island,20,82,1
+0-7 days,101,OTI,Brooklyn,1,2,1
+0-7 days,101,OTI,Queens,1,2,1
+0-7 days,101,OTI,Staten Island,2,6,1
+0-7 days,102,DSNY,Bronx,2,5,1
+0-7 days,102,DSNY,Brooklyn,2,3,1
+0-7 days,102,DSNY,Manhattan,3,4,1
+0-7 days,102,DSNY,Staten Island,1,2,1
+0-7 days,103,DSNY,Bronx,2,8,1
+0-7 days,103,DSNY,Brooklyn,4,13,1
+0-7 days,103,DSNY,Manhattan,1,1,1
+0-7 days,103,DSNY,Queens,2,5,1
+0-7 days,104,TLC,Manhattan,13,15,1
+0-7 days,104,TLC,Queens,3,4,1
+0-7 days,104,TLC,Unspecified,1,1,1
+0-7 days,105,DSNY,Bronx,4,17,1
+0-7 days,105,DSNY,Queens,4,16,1
+0-7 days,105,DSNY,Staten Island,1,6,1
+0-7 days,106,DPR,Bronx,11,35,1
+0-7 days,106,DPR,Brooklyn,45,184,1
+0-7 days,106,DPR,Manhattan,48,186,1
+0-7 days,106,DPR,Queens,46,182,1
+0-7 days,106,DPR,Staten Island,1,4,1
+0-7 days,107,DSNY,Bronx,30,61,1
+0-7 days,107,DSNY,Brooklyn,58,101,1
+0-7 days,107,DSNY,Manhattan,10,20,1
+0-7 days,107,DSNY,Queens,69,149,1
+0-7 days,107,DSNY,Staten Island,52,126,1
+0-7 days,108,DOHMH,Bronx,3,11,1
+0-7 days,108,DOHMH,Brooklyn,5,27,1
+0-7 days,108,DOHMH,Manhattan,60,295,1
+0-7 days,108,DOHMH,Queens,5,22,1
+0-7 days,108,DOHMH,Staten Island,2,12,1
+0-7 days,109,DOHMH,Brooklyn,1,2,1
+0-7 days,109,DOHMH,Manhattan,1,2,1
+0-7 days,112,DPR,Brooklyn,1,2,1
+0-7 days,112,DPR,Queens,8,34,1
+0-7 days,112,DPR,Staten Island,1,1,1
+0-7 days,113,DEP,Bronx,33,102,1
+0-7 days,113,DEP,Brooklyn,143,443,1
+0-7 days,113,DEP,Manhattan,158,518,1
+0-7 days,113,DEP,Queens,120,313,1
+0-7 days,113,DEP,Staten Island,10,27,1
+0-7 days,114,NYPD,Bronx,2,2,1
+0-7 days,114,NYPD,Brooklyn,4,4,1
+0-7 days,114,NYPD,Manhattan,8,8,1
+0-7 days,114,NYPD,Queens,5,5,1
+0-7 days,115,EDC,Bronx,4,15,1
+0-7 days,115,EDC,Brooklyn,4,16,1
+0-7 days,115,EDC,Manhattan,120,315,1
+0-7 days,115,EDC,Queens,5,20,1
+0-7 days,115,EDC,Staten Island,1,3,1
+0-7 days,118,NYPD,Bronx,38,41,1
+0-7 days,118,NYPD,Brooklyn,28,28,1
+0-7 days,118,NYPD,Manhattan,32,32,1
+0-7 days,118,NYPD,Queens,44,45,1
+0-7 days,118,NYPD,Staten Island,1,1,1
+0-7 days,119,NYPD,Bronx,4,4,1
+0-7 days,119,NYPD,Brooklyn,10,10,1
+0-7 days,119,NYPD,Manhattan,6,6,1
+0-7 days,119,NYPD,Queens,4,4,1
+0-7 days,120,NYPD,Brooklyn,1,1,1
+0-7 days,120,NYPD,Manhattan,1,1,1
+0-7 days,122,DOHMH,Bronx,8,39,1
+0-7 days,122,DOHMH,Brooklyn,17,57,1
+0-7 days,122,DOHMH,Manhattan,13,56,1
+0-7 days,122,DOHMH,Queens,6,28,1
+0-7 days,122,DOHMH,Staten Island,1,6,1
+0-7 days,123,DSNY,Bronx,11,31,1
+0-7 days,123,DSNY,Brooklyn,28,81,1
+0-7 days,123,DSNY,Manhattan,14,28,1
+0-7 days,123,DSNY,Queens,33,70,1
+0-7 days,123,DSNY,Staten Island,10,27,1
+0-7 days,125,DOT,Brooklyn,1,2,1
+0-7 days,125,DOT,Manhattan,11,31,1
+0-7 days,125,DOT,Queens,1,5,1
+0-7 days,126,HPD,Bronx,9,31,1
+0-7 days,126,HPD,Brooklyn,18,69,1
+0-7 days,126,HPD,Manhattan,21,95,1
+0-7 days,126,HPD,Queens,2,8,1
+0-7 days,127,DPR,Bronx,12,52,1
+0-7 days,127,DPR,Brooklyn,71,265,1
+0-7 days,127,DPR,Manhattan,3,13,1
+0-7 days,127,DPR,Queens,75,299,1
+0-7 days,127,DPR,Staten Island,16,57,1
+0-7 days,128,HPD,Bronx,485,1699,1
+0-7 days,128,HPD,Brooklyn,494,1823,1
+0-7 days,128,HPD,Manhattan,313,1140,1
+0-7 days,128,HPD,Queens,156,578,1
+0-7 days,128,HPD,Staten Island,24,84,1
+0-7 days,129,NYPD,Manhattan,1,1,1
+0-7 days,130,DOHMH,Brooklyn,4,24,1
+0-7 days,130,DOHMH,Queens,3,7,1
+0-7 days,132,DOB,Bronx,12,48,1
+0-7 days,132,DOB,Brooklyn,34,133,1
+0-7 days,132,DOB,Manhattan,8,28,1
+0-7 days,132,DOB,Queens,15,66,1
+0-7 days,132,DOB,Staten Island,9,33,1
+0-7 days,132,HPD,Bronx,402,1434,1
+0-7 days,132,HPD,Brooklyn,439,1629,1
+0-7 days,132,HPD,Manhattan,285,1082,1
+0-7 days,132,HPD,Queens,132,513,1
+0-7 days,132,HPD,Staten Island,19,72,1
+0-7 days,138,DOB,Brooklyn,2,3,1
+0-7 days,138,DOB,Manhattan,1,2,1
+0-7 days,138,DOB,Queens,1,2,1
+0-7 days,139,DSNY,Staten Island,1,2,1
+0-7 days,140,DSNY,Bronx,7,13,1
+0-7 days,140,DSNY,Brooklyn,37,104,1
+0-7 days,140,DSNY,Manhattan,4,6,1
+0-7 days,140,DSNY,Queens,9,16,1
+0-7 days,140,DSNY,Staten Island,8,23,1
+0-7 days,142,DOHMH,Bronx,48,190,1
+0-7 days,142,DOHMH,Brooklyn,124,447,1
+0-7 days,142,DOHMH,Manhattan,104,371,1
+0-7 days,142,DOHMH,Queens,54,192,1
+0-7 days,142,DOHMH,Staten Island,11,39,1
+0-7 days,143,DPR,Bronx,15,59,1
+0-7 days,143,DPR,Brooklyn,56,181,1
+0-7 days,143,DPR,Manhattan,2,13,1
+0-7 days,143,DPR,Queens,42,173,1
+0-7 days,143,DPR,Staten Island,19,57,1
+0-7 days,143,DPR,Unspecified,4,17,1
+0-7 days,144,HPD,Bronx,88,277,1
+0-7 days,144,HPD,Brooklyn,72,241,1
+0-7 days,144,HPD,Manhattan,58,222,1
+0-7 days,144,HPD,Queens,24,75,1
+0-7 days,144,HPD,Staten Island,1,4,1
+0-7 days,145,DSNY,Bronx,2,4,1
+0-7 days,145,DSNY,Brooklyn,9,24,1
+0-7 days,145,DSNY,Manhattan,3,7,1
+0-7 days,145,DSNY,Queens,13,38,1
+0-7 days,145,DSNY,Staten Island,3,9,1
+0-7 days,146,DOB,Brooklyn,1,2,1
+0-7 days,149,DEP,Bronx,31,105,1
+0-7 days,149,DEP,Brooklyn,64,207,1
+0-7 days,149,DEP,Manhattan,27,88,1
+0-7 days,149,DEP,Queens,142,550,1
+0-7 days,149,DEP,Staten Island,9,29,1
+0-7 days,149,DEP,Unspecified,1,4,1
+0-7 days,150,DOT,Bronx,24,66,1
+0-7 days,150,DOT,Brooklyn,81,249,1
+0-7 days,150,DOT,Manhattan,23,72,1
+0-7 days,150,DOT,Queens,62,204,1
+0-7 days,150,DOT,Staten Island,23,58,1
+0-7 days,151,DOHMH,Bronx,33,138,1
+0-7 days,151,DOHMH,Brooklyn,54,196,1
+0-7 days,151,DOHMH,Manhattan,40,133,1
+0-7 days,151,DOHMH,Queens,18,73,1
+0-7 days,151,DOHMH,Staten Island,2,8,1
+0-7 days,152,DSNY,Bronx,3,11,1
+0-7 days,152,DSNY,Staten Island,6,11,1
+0-7 days,156,DOB,Bronx,2,12,1
+0-7 days,156,DOB,Brooklyn,21,76,1
+0-7 days,156,DOB,Manhattan,24,75,1
+0-7 days,156,DOB,Queens,12,39,1
+0-7 days,156,DOB,Staten Island,2,4,1
+0-7 days,159,DOT,Bronx,38,100,1
+0-7 days,159,DOT,Brooklyn,130,422,1
+0-7 days,159,DOT,Manhattan,33,90,1
+0-7 days,159,DOT,Queens,137,347,1
+0-7 days,159,DOT,Staten Island,47,160,1
+0-7 days,160,DOT,Bronx,125,445,1
+0-7 days,160,DOT,Brooklyn,204,742,1
+0-7 days,160,DOT,Manhattan,144,518,1
+0-7 days,160,DOT,Queens,179,667,1
+0-7 days,160,DOT,Staten Island,73,259,1
+0-7 days,160,DOT,Unspecified,6,13,1
+0-7 days,161,DOT,Bronx,5,25,1
+0-7 days,161,DOT,Brooklyn,17,55,1
+0-7 days,161,DOT,Manhattan,7,29,1
+0-7 days,161,DOT,Queens,42,144,1
+0-7 days,161,DOT,Staten Island,5,11,1
+0-7 days,162,DOT,Bronx,13,39,1
+0-7 days,162,DOT,Brooklyn,18,60,1
+0-7 days,162,DOT,Manhattan,22,87,1
+0-7 days,162,DOT,Queens,88,361,1
+0-7 days,162,DOT,Staten Island,8,27,1
+0-7 days,163,DOT,Bronx,5,17,1
+0-7 days,163,DOT,Brooklyn,13,49,1
+0-7 days,163,DOT,Manhattan,5,12,1
+0-7 days,163,DOT,Queens,9,28,1
+0-7 days,163,DOT,Staten Island,1,3,1
+0-7 days,164,DSNY,Bronx,15,52,1
+0-7 days,164,DSNY,Brooklyn,22,40,1
+0-7 days,164,DSNY,Manhattan,8,24,1
+0-7 days,164,DSNY,Queens,4,12,1
+0-7 days,166,DOHMH,Bronx,1,4,1
+0-7 days,166,DOHMH,Brooklyn,1,2,1
+0-7 days,167,TLC,Brooklyn,4,12,1
+0-7 days,167,TLC,Manhattan,87,363,1
+0-7 days,167,TLC,Queens,81,322,1
+0-7 days,167,TLC,Unspecified,9,37,1
+0-7 days,168,TLC,Manhattan,1,5,1
+0-7 days,169,TLC,Bronx,1,2,1
+0-7 days,170,TLC,Manhattan,2,6,1
+0-7 days,170,TLC,Queens,8,38,1
+0-7 days,170,TLC,Unspecified,1,3,1
+0-7 days,171,DOHMH,Brooklyn,1,5,1
+0-7 days,172,NYPD,Brooklyn,1,1,1
+0-7 days,173,DOT,Bronx,22,81,1
+0-7 days,173,DOT,Brooklyn,55,202,1
+0-7 days,173,DOT,Manhattan,15,38,1
+0-7 days,173,DOT,Queens,60,194,1
+0-7 days,173,DOT,Staten Island,8,25,1
+0-7 days,177,DOHMH,Bronx,2,13,1
+0-7 days,177,DOHMH,Brooklyn,4,11,1
+0-7 days,177,DOHMH,Manhattan,1,4,1
+0-7 days,177,DOHMH,Queens,12,42,1
+0-7 days,177,DOHMH,Staten Island,2,9,1
+0-7 days,179,DOHMH,Bronx,9,30,1
+0-7 days,179,DOHMH,Brooklyn,8,29,1
+0-7 days,179,DOHMH,Manhattan,1,3,1
+0-7 days,179,DOHMH,Queens,8,26,1
+0-7 days,179,DOHMH,Staten Island,2,10,1
+0-7 days,180,HPD,Bronx,864,3323,1
+0-7 days,180,HPD,Brooklyn,784,3042,1
+0-7 days,180,HPD,Manhattan,456,1674,1
+0-7 days,180,HPD,Queens,319,1219,1
+0-7 days,180,HPD,Staten Island,49,169,1
+0-7 days,181,DOHMH,Bronx,3,3,1
+0-7 days,181,DOHMH,Brooklyn,3,12,1
+0-7 days,181,DOHMH,Manhattan,7,25,1
+0-7 days,181,DOHMH,Queens,2,7,1
+0-7 days,182,DPR,Brooklyn,4,16,1
+0-7 days,182,DPR,Queens,4,20,1
+0-7 days,183,NYPD,Queens,1,1,1
+0-7 days,187,DEP,Bronx,3,9,1
+0-7 days,187,DEP,Manhattan,8,23,1
+0-7 days,187,DEP,Queens,3,3,1
+0-7 days,188,HPD,Bronx,553,2127,1
+0-7 days,188,HPD,Brooklyn,791,3183,1
+0-7 days,188,HPD,Manhattan,338,1360,1
+0-7 days,188,HPD,Queens,306,1250,1
+0-7 days,188,HPD,Staten Island,36,135,1
+0-7 days,189,DEP,Bronx,21,48,1
+0-7 days,189,DEP,Brooklyn,110,322,1
+0-7 days,189,DEP,Manhattan,14,44,1
+0-7 days,189,DEP,Queens,69,244,1
+0-7 days,189,DEP,Staten Island,15,45,1
+0-7 days,190,DEP,Bronx,2,7,1
+0-7 days,190,DEP,Brooklyn,3,6,1
+0-7 days,190,DEP,Manhattan,4,13,1
+0-7 days,190,DEP,Queens,3,9,1
+0-7 days,194,DPR,Brooklyn,3,8,1
+0-7 days,194,DPR,Queens,3,8,1
+8-30 days,2,DSNY,Brooklyn,1,22,2
+8-30 days,2,DSNY,Manhattan,1,25,2
+8-30 days,2,DSNY,Queens,1,15,2
+8-30 days,2,DSNY,Staten Island,1,10,2
+8-30 days,3,DOB,Bronx,1,11,2
+8-30 days,4,DEP,Bronx,7,147,2
+8-30 days,4,DEP,Brooklyn,8,169,2
+8-30 days,4,DEP,Manhattan,22,342,2
+8-30 days,4,DEP,Queens,2,19,2
+8-30 days,4,DEP,Staten Island,1,9,2
+8-30 days,5,DOHMH,Brooklyn,1,10,2
+8-30 days,5,DOHMH,Manhattan,1,12,2
+8-30 days,6,DPR,Brooklyn,9,152,2
+8-30 days,6,DPR,Manhattan,8,189,2
+8-30 days,6,DPR,Queens,7,134,2
+8-30 days,8,HPD,Bronx,452,8065,2
+8-30 days,8,HPD,Brooklyn,381,7033,2
+8-30 days,8,HPD,Manhattan,234,4393,2
+8-30 days,8,HPD,Queens,139,2575,2
+8-30 days,8,HPD,Staten Island,11,210,2
+8-30 days,9,DOHMH,Brooklyn,3,57,2
+8-30 days,9,DOHMH,Manhattan,1,24,2
+8-30 days,9,DOHMH,Queens,1,8,2
+8-30 days,10,DOHMH,Brooklyn,2,41,2
+8-30 days,10,DOHMH,Queens,2,29,2
+8-30 days,11,DOT,Bronx,1,15,2
+8-30 days,11,DOT,Manhattan,2,33,2
+8-30 days,11,DOT,Queens,1,23,2
+8-30 days,12,DOB,Queens,1,8,2
+8-30 days,13,DOT,Brooklyn,6,97,2
+8-30 days,13,DOT,Manhattan,5,101,2
+8-30 days,13,DOT,Queens,3,61,2
+8-30 days,15,NYPD,Queens,1,21,2
+8-30 days,16,DOB,Bronx,50,874,2
+8-30 days,16,DOB,Brooklyn,53,949,2
+8-30 days,16,DOB,Manhattan,39,716,2
+8-30 days,16,DOB,Queens,45,831,2
+8-30 days,16,DOB,Staten Island,3,66,2
+8-30 days,17,DOB,Brooklyn,1,15,2
+8-30 days,17,DOB,Manhattan,1,10,2
+8-30 days,18,DOT,Brooklyn,12,159,2
+8-30 days,18,DOT,Manhattan,7,91,2
+8-30 days,18,DOT,Queens,2,38,2
+8-30 days,21,DOHMH,Manhattan,1,10,2
+8-30 days,24,DOB,Bronx,121,2522,2
+8-30 days,24,DOB,Brooklyn,213,4192,2
+8-30 days,24,DOB,Manhattan,80,1575,2
+8-30 days,24,DOB,Queens,842,16640,2
+8-30 days,24,DOB,Staten Island,78,1542,2
+8-30 days,25,DOT,Bronx,1,15,2
+8-30 days,25,DOT,Brooklyn,1,17,2
+8-30 days,25,DOT,Manhattan,2,31,2
+8-30 days,25,DOT,Queens,2,22,2
+8-30 days,25,DOT,Staten Island,1,16,2
+8-30 days,28,OOS,Bronx,76,1445,2
+8-30 days,28,OOS,Brooklyn,101,1732,2
+8-30 days,28,OOS,Manhattan,47,835,2
+8-30 days,28,OOS,Queens,39,711,2
+8-30 days,28,OOS,Staten Island,3,39,2
+8-30 days,30,DSNY,Bronx,1,23,2
+8-30 days,30,DSNY,Brooklyn,10,143,2
+8-30 days,30,DSNY,Manhattan,2,32,2
+8-30 days,30,DSNY,Queens,3,39,2
+8-30 days,31,DOHMH,Bronx,10,212,2
+8-30 days,31,DOHMH,Brooklyn,38,744,2
+8-30 days,31,DOHMH,Manhattan,34,647,2
+8-30 days,31,DOHMH,Queens,7,105,2
+8-30 days,33,DCWP,Bronx,157,3158,2
+8-30 days,33,DCWP,Brooklyn,307,5707,2
+8-30 days,33,DCWP,Manhattan,346,6730,2
+8-30 days,33,DCWP,Queens,242,4376,2
+8-30 days,33,DCWP,Staten Island,32,596,2
+8-30 days,33,DCWP,Unspecified,14,275,2
+8-30 days,34,DOHMH,Manhattan,1,16,2
+8-30 days,36,DOT,Bronx,11,223,2
+8-30 days,36,DOT,Brooklyn,53,978,2
+8-30 days,36,DOT,Manhattan,21,337,2
+8-30 days,36,DOT,Queens,57,880,2
+8-30 days,36,DOT,Staten Island,9,204,2
+8-30 days,37,DPR,Bronx,62,1315,2
+8-30 days,37,DPR,Brooklyn,86,1547,2
+8-30 days,37,DPR,Manhattan,7,142,2
+8-30 days,37,DPR,Queens,398,7319,2
+8-30 days,37,DPR,Staten Island,39,732,2
+8-30 days,37,DPR,Unspecified,2,38,2
+8-30 days,39,DSNY,Queens,1,13,2
+8-30 days,40,DPR,Bronx,14,283,2
+8-30 days,40,DPR,Brooklyn,35,690,2
+8-30 days,40,DPR,Manhattan,8,162,2
+8-30 days,40,DPR,Queens,142,2770,2
+8-30 days,40,DPR,Staten Island,16,336,2
+8-30 days,40,DPR,Unspecified,2,30,2
+8-30 days,46,DSNY,Bronx,13,211,2
+8-30 days,46,DSNY,Brooklyn,27,459,2
+8-30 days,46,DSNY,Manhattan,5,66,2
+8-30 days,46,DSNY,Queens,7,154,2
+8-30 days,46,DSNY,Staten Island,2,46,2
+8-30 days,48,HPD,Bronx,748,12999,2
+8-30 days,48,HPD,Brooklyn,647,11756,2
+8-30 days,48,HPD,Manhattan,516,9443,2
+8-30 days,48,HPD,Queens,256,4350,2
+8-30 days,48,HPD,Staten Island,27,500,2
+8-30 days,50,DOHMH,Bronx,2,41,2
+8-30 days,50,DOHMH,Brooklyn,5,95,2
+8-30 days,50,DOHMH,Manhattan,3,53,2
+8-30 days,50,DOHMH,Queens,6,106,2
+8-30 days,52,DEP,Unspecified,1,22,2
+8-30 days,54,DSNY,Manhattan,1,10,2
+8-30 days,55,DOT,Bronx,1,13,2
+8-30 days,56,HPD,Bronx,393,6981,2
+8-30 days,56,HPD,Brooklyn,368,6835,2
+8-30 days,56,HPD,Manhattan,373,7008,2
+8-30 days,56,HPD,Queens,162,2902,2
+8-30 days,56,HPD,Staten Island,17,278,2
+8-30 days,57,DOB,Brooklyn,12,155,2
+8-30 days,57,DOB,Manhattan,6,63,2
+8-30 days,57,DOB,Queens,5,50,2
+8-30 days,57,DOB,Staten Island,1,26,2
+8-30 days,58,DOB,Bronx,237,4271,2
+8-30 days,58,DOB,Brooklyn,115,2141,2
+8-30 days,58,DOB,Manhattan,172,3165,2
+8-30 days,58,DOB,Queens,92,1763,2
+8-30 days,58,DOB,Staten Island,7,123,2
+8-30 days,58,HPD,Bronx,21,381,2
+8-30 days,58,HPD,Brooklyn,22,403,2
+8-30 days,58,HPD,Manhattan,24,425,2
+8-30 days,58,HPD,Queens,20,308,2
+8-30 days,59,DOB,Bronx,15,244,2
+8-30 days,59,DOB,Brooklyn,60,1058,2
+8-30 days,59,DOB,Manhattan,51,1000,2
+8-30 days,59,DOB,Queens,11,177,2
+8-30 days,59,DOB,Staten Island,3,56,2
+8-30 days,61,DOT,Unspecified,2,24,2
+8-30 days,63,TLC,Manhattan,1,25,2
+8-30 days,64,HPD,Bronx,354,6395,2
+8-30 days,64,HPD,Brooklyn,313,5840,2
+8-30 days,64,HPD,Manhattan,291,5020,2
+8-30 days,64,HPD,Queens,108,1887,2
+8-30 days,64,HPD,Staten Island,12,220,2
+8-30 days,65,DOHMH,Bronx,91,1693,2
+8-30 days,65,DOHMH,Brooklyn,243,4783,2
+8-30 days,65,DOHMH,Manhattan,377,7400,2
+8-30 days,65,DOHMH,Queens,220,4317,2
+8-30 days,65,DOHMH,Staten Island,36,680,2
+8-30 days,65,DOHMH,Unspecified,3,43,2
+8-30 days,66,DOHMH,Bronx,8,123,2
+8-30 days,66,DOHMH,Brooklyn,27,493,2
+8-30 days,66,DOHMH,Manhattan,45,913,2
+8-30 days,66,DOHMH,Queens,13,216,2
+8-30 days,66,DOHMH,Staten Island,4,51,2
+8-30 days,67,TLC,Bronx,48,952,2
+8-30 days,67,TLC,Brooklyn,308,5903,2
+8-30 days,67,TLC,Manhattan,618,11953,2
+8-30 days,67,TLC,Queens,182,3381,2
+8-30 days,67,TLC,Staten Island,10,192,2
+8-30 days,67,TLC,Unspecified,52,1023,2
+8-30 days,68,TLC,Bronx,7,139,2
+8-30 days,68,TLC,Brooklyn,53,927,2
+8-30 days,68,TLC,Manhattan,24,490,2
+8-30 days,68,TLC,Queens,31,601,2
+8-30 days,68,TLC,Unspecified,3,52,2
+8-30 days,69,TLC,Manhattan,2,32,2
+8-30 days,69,TLC,Queens,1,12,2
+8-30 days,70,HPD,Bronx,570,10444,2
+8-30 days,70,HPD,Brooklyn,463,8591,2
+8-30 days,70,HPD,Manhattan,470,8995,2
+8-30 days,70,HPD,Queens,565,10366,2
+8-30 days,70,HPD,Staten Island,21,342,2
+8-30 days,71,DOB,Bronx,63,1172,2
+8-30 days,71,DOB,Brooklyn,445,8826,2
+8-30 days,71,DOB,Manhattan,112,2257,2
+8-30 days,71,DOB,Queens,197,3767,2
+8-30 days,71,DOB,Staten Island,78,1486,2
+8-30 days,72,DSNY,Bronx,58,1066,2
+8-30 days,72,DSNY,Brooklyn,174,3261,2
+8-30 days,72,DSNY,Manhattan,129,2306,2
+8-30 days,72,DSNY,Queens,105,1777,2
+8-30 days,72,DSNY,Staten Island,6,99,2
+8-30 days,73,DEP,Brooklyn,7,126,2
+8-30 days,73,DEP,Queens,12,204,2
+8-30 days,75,TLC,Bronx,1,8,2
+8-30 days,76,DOHMH,Bronx,1,20,2
+8-30 days,76,DOHMH,Brooklyn,1,30,2
+8-30 days,76,DOHMH,Queens,2,37,2
+8-30 days,77,DEP,Bronx,10,175,2
+8-30 days,77,DEP,Brooklyn,23,576,2
+8-30 days,77,DEP,Manhattan,20,356,2
+8-30 days,77,DEP,Queens,9,181,2
+8-30 days,79,HPD,Bronx,1049,26608,2
+8-30 days,79,HPD,Brooklyn,539,13736,2
+8-30 days,79,HPD,Manhattan,392,9686,2
+8-30 days,79,HPD,Queens,84,1817,2
+8-30 days,79,HPD,Staten Island,6,139,2
+8-30 days,80,DOT,Bronx,6,143,2
+8-30 days,80,DOT,Brooklyn,5,112,2
+8-30 days,80,DOT,Manhattan,6,138,2
+8-30 days,80,DOT,Queens,32,659,2
+8-30 days,80,DOT,Staten Island,1,22,2
+8-30 days,80,DSNY,Bronx,4,49,2
+8-30 days,80,DSNY,Brooklyn,1,10,2
+8-30 days,80,DSNY,Manhattan,4,60,2
+8-30 days,80,DSNY,Queens,6,102,2
+8-30 days,80,DSNY,Staten Island,2,48,2
+8-30 days,81,DOT,Brooklyn,1,29,2
+8-30 days,81,DOT,Queens,1,30,2
+8-30 days,82,DOT,Brooklyn,1,12,2
+8-30 days,84,DHS,Bronx,6,83,2
+8-30 days,84,DHS,Brooklyn,7,101,2
+8-30 days,84,DHS,Manhattan,11,183,2
+8-30 days,84,DHS,Queens,6,99,2
+8-30 days,85,DOHMH,Bronx,5,69,2
+8-30 days,85,DOHMH,Brooklyn,1,9,2
+8-30 days,85,DOHMH,Queens,3,32,2
+8-30 days,85,DOHMH,Staten Island,2,28,2
+8-30 days,87,DSNY,Bronx,2,24,2
+8-30 days,87,DSNY,Brooklyn,4,58,2
+8-30 days,87,DSNY,Queens,9,116,2
+8-30 days,87,DSNY,Staten Island,4,69,2
+8-30 days,87,DSNY,Unspecified,1,10,2
+8-30 days,90,DSNY,Queens,3,43,2
+8-30 days,90,DSNY,Staten Island,3,37,2
+8-30 days,91,DPR,Bronx,12,258,2
+8-30 days,91,DPR,Brooklyn,42,716,2
+8-30 days,91,DPR,Manhattan,17,321,2
+8-30 days,91,DPR,Queens,63,1316,2
+8-30 days,91,DPR,Staten Island,6,104,2
+8-30 days,92,DSNY,Bronx,1,19,2
+8-30 days,93,DOHMH,Brooklyn,5,77,2
+8-30 days,93,DOHMH,Manhattan,5,101,2
+8-30 days,94,DOHMH,Bronx,7,105,2
+8-30 days,94,DOHMH,Brooklyn,11,230,2
+8-30 days,94,DOHMH,Manhattan,8,154,2
+8-30 days,94,DOHMH,Queens,12,227,2
+8-30 days,94,DOHMH,Staten Island,1,25,2
+8-30 days,95,DEP,Manhattan,1,15,2
+8-30 days,97,DOB,Bronx,3,42,2
+8-30 days,97,DOB,Brooklyn,7,97,2
+8-30 days,97,DOB,Manhattan,1,17,2
+8-30 days,97,DOB,Queens,5,67,2
+8-30 days,98,DEP,Bronx,7,59,2
+8-30 days,98,DEP,Brooklyn,23,219,2
+8-30 days,98,DEP,Manhattan,8,71,2
+8-30 days,98,DEP,Queens,15,143,2
+8-30 days,98,DEP,Staten Island,4,36,2
+8-30 days,101,OTI,Queens,1,9,2
+8-30 days,102,DSNY,Brooklyn,3,50,2
+8-30 days,102,DSNY,Staten Island,2,25,2
+8-30 days,103,DSNY,Staten Island,1,15,2
+8-30 days,105,DSNY,Bronx,7,141,2
+8-30 days,105,DSNY,Brooklyn,27,537,2
+8-30 days,105,DSNY,Manhattan,5,123,2
+8-30 days,105,DSNY,Queens,28,585,2
+8-30 days,105,DSNY,Staten Island,4,77,2
+8-30 days,106,DPR,Bronx,40,662,2
+8-30 days,106,DPR,Brooklyn,204,3667,2
+8-30 days,106,DPR,Manhattan,172,3346,2
+8-30 days,106,DPR,Queens,144,2871,2
+8-30 days,106,DPR,Staten Island,3,50,2
+8-30 days,106,DPR,Unspecified,3,60,2
+8-30 days,107,DSNY,Queens,5,53,2
+8-30 days,107,DSNY,Staten Island,12,143,2
+8-30 days,108,DOHMH,Bronx,6,84,2
+8-30 days,108,DOHMH,Brooklyn,33,753,2
+8-30 days,108,DOHMH,Manhattan,76,1462,2
+8-30 days,108,DOHMH,Queens,45,867,2
+8-30 days,108,DOHMH,Staten Island,1,28,2
+8-30 days,111,DOT,Unspecified,1,11,2
+8-30 days,112,DPR,Bronx,3,78,2
+8-30 days,112,DPR,Brooklyn,12,230,2
+8-30 days,112,DPR,Manhattan,4,79,2
+8-30 days,112,DPR,Queens,34,640,2
+8-30 days,112,DPR,Staten Island,8,202,2
+8-30 days,113,DEP,Bronx,30,523,2
+8-30 days,113,DEP,Brooklyn,162,2796,2
+8-30 days,113,DEP,Manhattan,236,4100,2
+8-30 days,113,DEP,Queens,76,1136,2
+8-30 days,113,DEP,Staten Island,9,122,2
+8-30 days,115,EDC,Bronx,8,124,2
+8-30 days,115,EDC,Brooklyn,48,880,2
+8-30 days,115,EDC,Manhattan,303,6000,2
+8-30 days,115,EDC,Queens,18,324,2
+8-30 days,115,EDC,Staten Island,3,56,2
+8-30 days,116,NYPD,Queens,1,20,2
+8-30 days,118,NYPD,Bronx,1,25,2
+8-30 days,119,NYPD,Bronx,2,33,2
+8-30 days,122,DOHMH,Bronx,12,213,2
+8-30 days,122,DOHMH,Brooklyn,27,511,2
+8-30 days,122,DOHMH,Manhattan,25,467,2
+8-30 days,122,DOHMH,Queens,35,616,2
+8-30 days,123,DSNY,Bronx,3,71,2
+8-30 days,123,DSNY,Brooklyn,28,432,2
+8-30 days,123,DSNY,Manhattan,1,10,2
+8-30 days,123,DSNY,Queens,1,27,2
+8-30 days,123,DSNY,Staten Island,2,38,2
+8-30 days,123,DSNY,Unspecified,1,21,2
+8-30 days,125,DOT,Brooklyn,10,173,2
+8-30 days,125,DOT,Manhattan,39,764,2
+8-30 days,125,DOT,Queens,1,10,2
+8-30 days,126,HPD,Bronx,9,124,2
+8-30 days,126,HPD,Brooklyn,20,322,2
+8-30 days,126,HPD,Manhattan,18,312,2
+8-30 days,126,HPD,Queens,8,100,2
+8-30 days,126,HPD,Staten Island,3,39,2
+8-30 days,127,DPR,Bronx,39,775,2
+8-30 days,127,DPR,Brooklyn,160,3143,2
+8-30 days,127,DPR,Manhattan,17,338,2
+8-30 days,127,DPR,Queens,250,4879,2
+8-30 days,127,DPR,Staten Island,38,824,2
+8-30 days,127,DPR,Unspecified,3,58,2
+8-30 days,128,HPD,Bronx,714,12275,2
+8-30 days,128,HPD,Brooklyn,733,12811,2
+8-30 days,128,HPD,Manhattan,530,9526,2
+8-30 days,128,HPD,Queens,261,4853,2
+8-30 days,128,HPD,Staten Island,15,261,2
+8-30 days,129,NYPD,Staten Island,1,26,2
+8-30 days,130,DOHMH,Brooklyn,12,112,2
+8-30 days,130,DOHMH,Queens,1,11,2
+8-30 days,132,DOB,Bronx,15,258,2
+8-30 days,132,DOB,Brooklyn,19,354,2
+8-30 days,132,DOB,Manhattan,19,331,2
+8-30 days,132,DOB,Queens,25,466,2
+8-30 days,132,DOB,Staten Island,15,248,2
+8-30 days,132,DOB,Unspecified,1,9,2
+8-30 days,132,HPD,Bronx,802,14644,2
+8-30 days,132,HPD,Brooklyn,742,13258,2
+8-30 days,132,HPD,Manhattan,692,13490,2
+8-30 days,132,HPD,Queens,331,6098,2
+8-30 days,132,HPD,Staten Island,29,495,2
+8-30 days,133,DOHMH,Queens,1,17,2
+8-30 days,135,OTI,Staten Island,1,29,2
+8-30 days,138,DOB,Brooklyn,1,14,2
+8-30 days,138,DOB,Queens,1,26,2
+8-30 days,138,DOB,Staten Island,1,10,2
+8-30 days,140,DSNY,Brooklyn,29,531,2
+8-30 days,140,DSNY,Staten Island,1,14,2
+8-30 days,141,DSNY,Brooklyn,1,11,2
+8-30 days,141,DSNY,Queens,2,42,2
+8-30 days,142,DOHMH,Bronx,49,756,2
+8-30 days,142,DOHMH,Brooklyn,189,3355,2
+8-30 days,142,DOHMH,Manhattan,157,2589,2
+8-30 days,142,DOHMH,Queens,146,2567,2
+8-30 days,142,DOHMH,Staten Island,16,354,2
+8-30 days,143,DPR,Bronx,63,1291,2
+8-30 days,143,DPR,Brooklyn,168,3208,2
+8-30 days,143,DPR,Manhattan,31,554,2
+8-30 days,143,DPR,Queens,188,3764,2
+8-30 days,143,DPR,Staten Island,75,1535,2
+8-30 days,143,DPR,Unspecified,9,181,2
+8-30 days,144,HPD,Bronx,115,2093,2
+8-30 days,144,HPD,Brooklyn,171,3226,2
+8-30 days,144,HPD,Manhattan,121,2212,2
+8-30 days,144,HPD,Queens,88,1646,2
+8-30 days,144,HPD,Staten Island,8,139,2
+8-30 days,145,DSNY,Brooklyn,1,21,2
+8-30 days,145,DSNY,Manhattan,1,8,2
+8-30 days,145,DSNY,Queens,2,29,2
+8-30 days,145,DSNY,Staten Island,3,60,2
+8-30 days,145,DSNY,Unspecified,1,19,2
+8-30 days,149,DEP,Bronx,34,581,2
+8-30 days,149,DEP,Brooklyn,154,2469,2
+8-30 days,149,DEP,Manhattan,36,726,2
+8-30 days,149,DEP,Queens,136,1845,2
+8-30 days,149,DEP,Staten Island,7,104,2
+8-30 days,150,DOT,Bronx,16,218,2
+8-30 days,150,DOT,Brooklyn,55,842,2
+8-30 days,150,DOT,Manhattan,29,477,2
+8-30 days,150,DOT,Queens,52,791,2
+8-30 days,150,DOT,Staten Island,11,148,2
+8-30 days,151,DOHMH,Bronx,85,1588,2
+8-30 days,151,DOHMH,Brooklyn,138,2767,2
+8-30 days,151,DOHMH,Manhattan,109,2181,2
+8-30 days,151,DOHMH,Queens,67,1310,2
+8-30 days,151,DOHMH,Staten Island,12,249,2
+8-30 days,156,DOB,Bronx,7,130,2
+8-30 days,156,DOB,Brooklyn,45,832,2
+8-30 days,156,DOB,Manhattan,48,873,2
+8-30 days,156,DOB,Queens,38,820,2
+8-30 days,156,DOB,Unspecified,1,28,2
+8-30 days,159,DOT,Bronx,38,774,2
+8-30 days,159,DOT,Brooklyn,135,2154,2
+8-30 days,159,DOT,Manhattan,27,458,2
+8-30 days,159,DOT,Queens,50,712,2
+8-30 days,159,DOT,Staten Island,26,444,2
+8-30 days,159,DOT,Unspecified,1,10,2
+8-30 days,160,DOT,Bronx,665,12394,2
+8-30 days,160,DOT,Brooklyn,690,12747,2
+8-30 days,160,DOT,Manhattan,459,8415,2
+8-30 days,160,DOT,Queens,385,6616,2
+8-30 days,160,DOT,Staten Island,260,4821,2
+8-30 days,160,DOT,Unspecified,10,196,2
+8-30 days,161,DOT,Bronx,8,155,2
+8-30 days,161,DOT,Brooklyn,16,290,2
+8-30 days,161,DOT,Manhattan,14,250,2
+8-30 days,161,DOT,Queens,34,575,2
+8-30 days,161,DOT,Staten Island,4,61,2
+8-30 days,162,DOT,Bronx,11,125,2
+8-30 days,162,DOT,Brooklyn,7,121,2
+8-30 days,162,DOT,Manhattan,11,181,2
+8-30 days,162,DOT,Queens,61,755,2
+8-30 days,162,DOT,Staten Island,4,48,2
+8-30 days,163,DOT,Bronx,13,237,2
+8-30 days,163,DOT,Brooklyn,14,292,2
+8-30 days,163,DOT,Manhattan,22,397,2
+8-30 days,163,DOT,Queens,31,596,2
+8-30 days,163,DOT,Staten Island,2,41,2
+8-30 days,164,DSNY,Bronx,1,11,2
+8-30 days,164,DSNY,Queens,2,20,2
+8-30 days,166,DOHMH,Brooklyn,1,19,2
+8-30 days,166,DOHMH,Manhattan,6,141,2
+8-30 days,166,DOHMH,Queens,1,30,2
+8-30 days,167,TLC,Bronx,5,85,2
+8-30 days,167,TLC,Brooklyn,15,332,2
+8-30 days,167,TLC,Manhattan,376,7404,2
+8-30 days,167,TLC,Queens,225,4356,2
+8-30 days,167,TLC,Staten Island,1,11,2
+8-30 days,167,TLC,Unspecified,30,598,2
+8-30 days,168,TLC,Bronx,1,19,2
+8-30 days,168,TLC,Manhattan,8,159,2
+8-30 days,168,TLC,Queens,4,84,2
+8-30 days,168,TLC,Unspecified,1,22,2
+8-30 days,169,TLC,Queens,1,19,2
+8-30 days,170,TLC,Bronx,1,16,2
+8-30 days,170,TLC,Manhattan,34,641,2
+8-30 days,170,TLC,Queens,17,314,2
+8-30 days,170,TLC,Unspecified,4,66,2
+8-30 days,171,DOHMH,Bronx,1,30,2
+8-30 days,171,DOHMH,Brooklyn,3,38,2
+8-30 days,171,DOHMH,Manhattan,3,80,2
+8-30 days,171,DOHMH,Queens,2,35,2
+8-30 days,171,DOHMH,Staten Island,1,22,2
+8-30 days,173,DOT,Bronx,32,501,2
+8-30 days,173,DOT,Brooklyn,70,1136,2
+8-30 days,173,DOT,Manhattan,28,486,2
+8-30 days,173,DOT,Queens,80,1297,2
+8-30 days,173,DOT,Staten Island,11,211,2
+8-30 days,173,DOT,Unspecified,2,21,2
+8-30 days,177,DOHMH,Bronx,9,100,2
+8-30 days,177,DOHMH,Brooklyn,7,92,2
+8-30 days,177,DOHMH,Manhattan,7,101,2
+8-30 days,177,DOHMH,Queens,10,124,2
+8-30 days,177,DOHMH,Staten Island,1,11,2
+8-30 days,178,DOHMH,Manhattan,1,11,2
+8-30 days,179,DOHMH,Bronx,16,203,2
+8-30 days,179,DOHMH,Brooklyn,26,389,2
+8-30 days,179,DOHMH,Manhattan,7,106,2
+8-30 days,179,DOHMH,Queens,23,440,2
+8-30 days,179,DOHMH,Staten Island,1,19,2
+8-30 days,180,HPD,Bronx,1682,29872,2
+8-30 days,180,HPD,Brooklyn,1709,31199,2
+8-30 days,180,HPD,Manhattan,1329,24771,2
+8-30 days,180,HPD,Queens,800,14872,2
+8-30 days,180,HPD,Staten Island,74,1179,2
+8-30 days,181,DOHMH,Bronx,2,22,2
+8-30 days,181,DOHMH,Brooklyn,7,109,2
+8-30 days,181,DOHMH,Manhattan,7,129,2
+8-30 days,181,DOHMH,Queens,7,139,2
+8-30 days,181,DOHMH,Staten Island,1,9,2
+8-30 days,182,DPR,Brooklyn,7,124,2
+8-30 days,182,DPR,Queens,6,135,2
+8-30 days,185,DPR,Brooklyn,1,21,2
+8-30 days,187,DEP,Bronx,2,46,2
+8-30 days,187,DEP,Manhattan,2,42,2
+8-30 days,188,HPD,Bronx,837,12640,2
+8-30 days,188,HPD,Brooklyn,1045,17147,2
+8-30 days,188,HPD,Manhattan,698,11515,2
+8-30 days,188,HPD,Queens,398,6099,2
+8-30 days,188,HPD,Staten Island,31,584,2
+8-30 days,189,DEP,Bronx,30,435,2
+8-30 days,189,DEP,Brooklyn,105,1759,2
+8-30 days,189,DEP,Manhattan,15,274,2
+8-30 days,189,DEP,Queens,180,3287,2
+8-30 days,189,DEP,Staten Island,28,437,2
+8-30 days,190,DEP,Brooklyn,3,41,2
+8-30 days,190,DEP,Manhattan,1,8,2
+8-30 days,190,DEP,Queens,1,16,2
+8-30 days,190,DEP,Staten Island,2,50,2
+8-30 days,192,DOT,Brooklyn,2,37,2
+8-30 days,192,DOT,Manhattan,2,35,2
+8-30 days,194,DPR,Bronx,2,36,2
+8-30 days,194,DPR,Brooklyn,2,29,2
+8-30 days,194,DPR,Queens,17,338,2
+8-30 days,194,DPR,Staten Island,2,24,2
+31-90 days,2,NYPD,Bronx,1,57,3
+31-90 days,4,DEP,Bronx,7,367,3
+31-90 days,4,DEP,Brooklyn,2,142,3
+31-90 days,4,DEP,Manhattan,9,515,3
+31-90 days,4,DEP,Queens,2,85,3
+31-90 days,4,DEP,Staten Island,2,105,3
+31-90 days,5,DOHMH,Brooklyn,2,63,3
+31-90 days,6,DPR,Brooklyn,9,584,3
+31-90 days,6,DPR,Manhattan,35,1999,3
+31-90 days,6,DPR,Queens,11,617,3
+31-90 days,8,HPD,Bronx,392,19923,3
+31-90 days,8,HPD,Brooklyn,481,26957,3
+31-90 days,8,HPD,Manhattan,351,19209,3
+31-90 days,8,HPD,Queens,137,7238,3
+31-90 days,8,HPD,Staten Island,14,682,3
+31-90 days,9,DOHMH,Brooklyn,1,31,3
+31-90 days,9,DOHMH,Manhattan,2,71,3
+31-90 days,9,DOHMH,Queens,1,50,3
+31-90 days,10,DOHMH,Brooklyn,2,102,3
+31-90 days,10,DOHMH,Manhattan,2,102,3
+31-90 days,10,DOHMH,Queens,2,128,3
+31-90 days,11,DOT,Brooklyn,2,106,3
+31-90 days,13,DOT,Bronx,2,84,3
+31-90 days,13,DOT,Brooklyn,20,1063,3
+31-90 days,13,DOT,Manhattan,9,553,3
+31-90 days,13,DOT,Queens,1,60,3
+31-90 days,15,NYPD,Bronx,1,52,3
+31-90 days,16,DOB,Bronx,63,3135,3
+31-90 days,16,DOB,Brooklyn,29,1228,3
+31-90 days,16,DOB,Manhattan,29,1291,3
+31-90 days,16,DOB,Queens,24,1048,3
+31-90 days,16,DOB,Staten Island,3,105,3
+31-90 days,17,DOB,Brooklyn,2,98,3
+31-90 days,17,DOB,Manhattan,6,365,3
+31-90 days,17,DOB,Staten Island,1,71,3
+31-90 days,18,DOT,Brooklyn,2,131,3
+31-90 days,18,DOT,Manhattan,3,179,3
+31-90 days,18,DOT,Queens,1,47,3
+31-90 days,21,DOHMH,Brooklyn,1,58,3
+31-90 days,21,DOHMH,Manhattan,3,178,3
+31-90 days,23,DOB,Staten Island,1,81,3
+31-90 days,24,DOB,Bronx,170,9281,3
+31-90 days,24,DOB,Brooklyn,583,33907,3
+31-90 days,24,DOB,Manhattan,117,6135,3
+31-90 days,24,DOB,Queens,1306,73512,3
+31-90 days,24,DOB,Staten Island,141,8352,3
+31-90 days,24,DOB,Unspecified,1,53,3
+31-90 days,25,DOT,Bronx,1,39,3
+31-90 days,25,DOT,Manhattan,1,33,3
+31-90 days,27,DOHMH,Manhattan,1,52,3
+31-90 days,28,OOS,Bronx,89,5191,3
+31-90 days,28,OOS,Brooklyn,172,10008,3
+31-90 days,28,OOS,Manhattan,101,6411,3
+31-90 days,28,OOS,Queens,80,4495,3
+31-90 days,28,OOS,Staten Island,5,268,3
+31-90 days,31,DOHMH,Bronx,33,1970,3
+31-90 days,31,DOHMH,Brooklyn,83,4984,3
+31-90 days,31,DOHMH,Manhattan,52,3145,3
+31-90 days,31,DOHMH,Queens,25,1757,3
+31-90 days,31,DOHMH,Staten Island,2,98,3
+31-90 days,33,DCWP,Bronx,27,1111,3
+31-90 days,33,DCWP,Brooklyn,103,5198,3
+31-90 days,33,DCWP,Manhattan,80,3363,3
+31-90 days,33,DCWP,Queens,75,3683,3
+31-90 days,33,DCWP,Staten Island,12,455,3
+31-90 days,33,DCWP,Unspecified,7,373,3
+31-90 days,36,DOT,Bronx,10,426,3
+31-90 days,36,DOT,Brooklyn,50,2245,3
+31-90 days,36,DOT,Manhattan,17,857,3
+31-90 days,36,DOT,Queens,33,1770,3
+31-90 days,36,DOT,Staten Island,10,461,3
+31-90 days,37,DPR,Bronx,71,3540,3
+31-90 days,37,DPR,Brooklyn,244,15653,3
+31-90 days,37,DPR,Manhattan,45,2933,3
+31-90 days,37,DPR,Queens,561,33909,3
+31-90 days,37,DPR,Staten Island,48,2986,3
+31-90 days,37,DPR,Unspecified,11,621,3
+31-90 days,40,DPR,Bronx,26,1637,3
+31-90 days,40,DPR,Brooklyn,110,7147,3
+31-90 days,40,DPR,Manhattan,33,2114,3
+31-90 days,40,DPR,Queens,288,16708,3
+31-90 days,40,DPR,Staten Island,50,3117,3
+31-90 days,40,DPR,Unspecified,7,400,3
+31-90 days,44,DOB,Staten Island,1,72,3
+31-90 days,45,DSNY,Brooklyn,1,31,3
+31-90 days,45,DSNY,Staten Island,1,32,3
+31-90 days,46,DSNY,Bronx,49,2968,3
+31-90 days,46,DSNY,Brooklyn,30,1968,3
+31-90 days,46,DSNY,Manhattan,7,391,3
+31-90 days,46,DSNY,Queens,34,2122,3
+31-90 days,46,DSNY,Staten Island,13,824,3
+31-90 days,48,HPD,Bronx,523,25069,3
+31-90 days,48,HPD,Brooklyn,698,38004,3
+31-90 days,48,HPD,Manhattan,651,35318,3
+31-90 days,48,HPD,Queens,239,12730,3
+31-90 days,48,HPD,Staten Island,19,888,3
+31-90 days,50,DOHMH,Bronx,3,162,3
+31-90 days,50,DOHMH,Brooklyn,6,285,3
+31-90 days,50,DOHMH,Manhattan,2,71,3
+31-90 days,50,DOHMH,Queens,2,80,3
+31-90 days,56,HPD,Bronx,270,13010,3
+31-90 days,56,HPD,Brooklyn,426,23799,3
+31-90 days,56,HPD,Manhattan,322,17673,3
+31-90 days,56,HPD,Queens,191,10010,3
+31-90 days,56,HPD,Staten Island,13,672,3
+31-90 days,57,DOB,Bronx,1,56,3
+31-90 days,57,DOB,Brooklyn,19,855,3
+31-90 days,57,DOB,Queens,2,124,3
+31-90 days,58,DOB,Bronx,191,8161,3
+31-90 days,58,DOB,Brooklyn,73,3383,3
+31-90 days,58,DOB,Manhattan,114,5235,3
+31-90 days,58,DOB,Queens,82,3638,3
+31-90 days,58,DOB,Staten Island,4,165,3
+31-90 days,58,HPD,Bronx,30,1360,3
+31-90 days,58,HPD,Brooklyn,23,1353,3
+31-90 days,58,HPD,Manhattan,19,1104,3
+31-90 days,58,HPD,Queens,15,771,3
+31-90 days,59,DOB,Bronx,10,424,3
+31-90 days,59,DOB,Brooklyn,24,1214,3
+31-90 days,59,DOB,Manhattan,23,1145,3
+31-90 days,59,DOB,Queens,7,388,3
+31-90 days,59,DOB,Staten Island,2,68,3
+31-90 days,63,TLC,Manhattan,1,32,3
+31-90 days,63,TLC,Queens,1,79,3
+31-90 days,64,HPD,Bronx,231,10988,3
+31-90 days,64,HPD,Brooklyn,338,18391,3
+31-90 days,64,HPD,Manhattan,344,18381,3
+31-90 days,64,HPD,Queens,115,6272,3
+31-90 days,64,HPD,Staten Island,8,385,3
+31-90 days,65,DOHMH,Bronx,127,5820,3
+31-90 days,65,DOHMH,Brooklyn,292,13524,3
+31-90 days,65,DOHMH,Manhattan,432,19468,3
+31-90 days,65,DOHMH,Queens,252,11506,3
+31-90 days,65,DOHMH,Staten Island,38,1743,3
+31-90 days,65,DOHMH,Unspecified,8,350,3
+31-90 days,66,DOHMH,Bronx,3,98,3
+31-90 days,66,DOHMH,Brooklyn,3,105,3
+31-90 days,66,DOHMH,Manhattan,12,413,3
+31-90 days,66,DOHMH,Queens,2,76,3
+31-90 days,66,DOHMH,Staten Island,1,39,3
+31-90 days,67,TLC,Bronx,169,9831,3
+31-90 days,67,TLC,Brooklyn,1038,62387,3
+31-90 days,67,TLC,Manhattan,1335,81156,3
+31-90 days,67,TLC,Queens,564,33327,3
+31-90 days,67,TLC,Staten Island,20,1106,3
+31-90 days,67,TLC,Unspecified,117,7037,3
+31-90 days,68,TLC,Bronx,5,287,3
+31-90 days,68,TLC,Brooklyn,41,2354,3
+31-90 days,68,TLC,Manhattan,40,2544,3
+31-90 days,68,TLC,Queens,36,2109,3
+31-90 days,68,TLC,Staten Island,3,193,3
+31-90 days,68,TLC,Unspecified,4,245,3
+31-90 days,69,TLC,Manhattan,6,354,3
+31-90 days,70,HPD,Bronx,389,19226,3
+31-90 days,70,HPD,Brooklyn,574,32138,3
+31-90 days,70,HPD,Manhattan,633,35384,3
+31-90 days,70,HPD,Queens,1358,80791,3
+31-90 days,70,HPD,Staten Island,7,317,3
+31-90 days,71,DOB,Bronx,113,6353,3
+31-90 days,71,DOB,Brooklyn,779,43755,3
+31-90 days,71,DOB,Manhattan,192,9937,3
+31-90 days,71,DOB,Queens,437,24541,3
+31-90 days,71,DOB,Staten Island,95,5765,3
+31-90 days,71,DOB,Unspecified,5,273,3
+31-90 days,72,DSNY,Bronx,22,1000,3
+31-90 days,72,DSNY,Brooklyn,50,2189,3
+31-90 days,72,DSNY,Manhattan,123,5031,3
+31-90 days,72,DSNY,Queens,16,662,3
+31-90 days,72,DSNY,Staten Island,12,493,3
+31-90 days,73,DEP,Bronx,2,95,3
+31-90 days,73,DEP,Brooklyn,12,644,3
+31-90 days,73,DEP,Queens,12,845,3
+31-90 days,74,TLC,Brooklyn,3,158,3
+31-90 days,74,TLC,Manhattan,3,139,3
+31-90 days,74,TLC,Queens,10,524,3
+31-90 days,74,TLC,Unspecified,1,49,3
+31-90 days,75,TLC,Brooklyn,3,111,3
+31-90 days,75,TLC,Manhattan,1,46,3
+31-90 days,75,TLC,Queens,1,60,3
+31-90 days,75,TLC,Unspecified,1,38,3
+31-90 days,76,DOHMH,Bronx,16,1097,3
+31-90 days,76,DOHMH,Brooklyn,19,1448,3
+31-90 days,76,DOHMH,Manhattan,13,859,3
+31-90 days,76,DOHMH,Queens,21,1548,3
+31-90 days,76,DOHMH,Staten Island,6,431,3
+31-90 days,77,DEP,Bronx,5,234,3
+31-90 days,77,DEP,Brooklyn,5,222,3
+31-90 days,77,DEP,Manhattan,6,246,3
+31-90 days,77,DEP,Queens,2,76,3
+31-90 days,79,HPD,Bronx,3532,193575,3
+31-90 days,79,HPD,Brooklyn,1217,72222,3
+31-90 days,79,HPD,Manhattan,1494,84378,3
+31-90 days,79,HPD,Queens,228,14595,3
+31-90 days,79,HPD,Staten Island,10,574,3
+31-90 days,80,DOT,Bronx,7,422,3
+31-90 days,80,DOT,Brooklyn,15,902,3
+31-90 days,80,DOT,Manhattan,7,362,3
+31-90 days,80,DOT,Queens,45,2327,3
+31-90 days,80,DOT,Staten Island,3,179,3
+31-90 days,80,DSNY,Bronx,1,38,3
+31-90 days,80,DSNY,Queens,2,157,3
+31-90 days,81,DOT,Brooklyn,1,35,3
+31-90 days,81,DOT,Manhattan,5,277,3
+31-90 days,83,DOT,Queens,2,161,3
+31-90 days,84,DHS,Manhattan,2,163,3
+31-90 days,85,DOHMH,Manhattan,1,71,3
+31-90 days,86,DOHMH,Brooklyn,1,90,3
+31-90 days,87,DSNY,Bronx,8,550,3
+31-90 days,87,DSNY,Brooklyn,12,679,3
+31-90 days,87,DSNY,Manhattan,6,419,3
+31-90 days,87,DSNY,Queens,15,906,3
+31-90 days,87,DSNY,Staten Island,6,221,3
+31-90 days,87,DSNY,Unspecified,1,54,3
+31-90 days,89,NYPD,Bronx,1,52,3
+31-90 days,89,NYPD,Brooklyn,1,75,3
+31-90 days,89,NYPD,Queens,1,74,3
+31-90 days,91,DPR,Bronx,26,1428,3
+31-90 days,91,DPR,Brooklyn,51,3108,3
+31-90 days,91,DPR,Manhattan,42,2590,3
+31-90 days,91,DPR,Queens,157,9469,3
+31-90 days,91,DPR,Staten Island,8,473,3
+31-90 days,91,DPR,Unspecified,2,115,3
+31-90 days,92,DSNY,Bronx,2,101,3
+31-90 days,92,DSNY,Brooklyn,2,128,3
+31-90 days,92,DSNY,Manhattan,1,38,3
+31-90 days,92,DSNY,Queens,3,157,3
+31-90 days,92,DSNY,Staten Island,1,76,3
+31-90 days,94,DOHMH,Bronx,3,159,3
+31-90 days,94,DOHMH,Brooklyn,7,422,3
+31-90 days,94,DOHMH,Manhattan,3,131,3
+31-90 days,94,DOHMH,Queens,3,114,3
+31-90 days,94,DOHMH,Staten Island,1,47,3
+31-90 days,95,DEP,Bronx,1,69,3
+31-90 days,95,DEP,Brooklyn,1,83,3
+31-90 days,95,DEP,Queens,2,145,3
+31-90 days,95,DEP,Staten Island,6,446,3
+31-90 days,97,DOB,Manhattan,1,32,3
+31-90 days,97,DOB,Queens,1,47,3
+31-90 days,98,DEP,Bronx,1,77,3
+31-90 days,98,DEP,Brooklyn,6,405,3
+31-90 days,98,DEP,Manhattan,1,43,3
+31-90 days,98,DEP,Queens,1,77,3
+31-90 days,98,DEP,Staten Island,1,41,3
+31-90 days,101,OTI,Brooklyn,1,81,3
+31-90 days,101,OTI,Manhattan,1,90,3
+31-90 days,105,DSNY,Bronx,26,1597,3
+31-90 days,105,DSNY,Brooklyn,83,5475,3
+31-90 days,105,DSNY,Manhattan,23,1482,3
+31-90 days,105,DSNY,Queens,52,3535,3
+31-90 days,105,DSNY,Staten Island,12,820,3
+31-90 days,106,DPR,Bronx,6,315,3
+31-90 days,106,DPR,Brooklyn,413,24570,3
+31-90 days,106,DPR,Manhattan,593,35859,3
+31-90 days,106,DPR,Queens,512,32834,3
+31-90 days,106,DPR,Staten Island,2,92,3
+31-90 days,108,DOHMH,Bronx,16,788,3
+31-90 days,108,DOHMH,Brooklyn,47,2088,3
+31-90 days,108,DOHMH,Manhattan,110,5139,3
+31-90 days,108,DOHMH,Queens,51,2490,3
+31-90 days,108,DOHMH,Staten Island,2,100,3
+31-90 days,112,DPR,Bronx,11,643,3
+31-90 days,112,DPR,Brooklyn,60,3482,3
+31-90 days,112,DPR,Manhattan,17,1119,3
+31-90 days,112,DPR,Queens,70,4188,3
+31-90 days,112,DPR,Staten Island,9,502,3
+31-90 days,113,DEP,Bronx,30,1725,3
+31-90 days,113,DEP,Brooklyn,72,3576,3
+31-90 days,113,DEP,Manhattan,55,2760,3
+31-90 days,113,DEP,Queens,13,710,3
+31-90 days,113,DEP,Staten Island,4,211,3
+31-90 days,115,EDC,Bronx,14,910,3
+31-90 days,115,EDC,Brooklyn,263,16786,3
+31-90 days,115,EDC,Manhattan,464,28614,3
+31-90 days,115,EDC,Queens,101,6614,3
+31-90 days,115,EDC,Staten Island,13,846,3
+31-90 days,118,NYPD,Bronx,2,156,3
+31-90 days,118,NYPD,Manhattan,1,76,3
+31-90 days,119,NYPD,Manhattan,2,133,3
+31-90 days,122,DOHMH,Bronx,16,731,3
+31-90 days,122,DOHMH,Brooklyn,45,2053,3
+31-90 days,122,DOHMH,Manhattan,34,1391,3
+31-90 days,122,DOHMH,Queens,14,663,3
+31-90 days,122,DOHMH,Staten Island,1,50,3
+31-90 days,123,DSNY,Bronx,6,413,3
+31-90 days,123,DSNY,Brooklyn,5,289,3
+31-90 days,123,DSNY,Queens,9,565,3
+31-90 days,123,DSNY,Staten Island,22,1653,3
+31-90 days,125,DOT,Brooklyn,13,717,3
+31-90 days,125,DOT,Manhattan,44,2424,3
+31-90 days,126,HPD,Bronx,4,187,3
+31-90 days,126,HPD,Brooklyn,16,822,3
+31-90 days,126,HPD,Manhattan,23,1124,3
+31-90 days,126,HPD,Queens,4,210,3
+31-90 days,127,DPR,Bronx,118,7416,3
+31-90 days,127,DPR,Brooklyn,737,49048,3
+31-90 days,127,DPR,Manhattan,43,2797,3
+31-90 days,127,DPR,Queens,959,63222,3
+31-90 days,127,DPR,Staten Island,106,6998,3
+31-90 days,127,DPR,Unspecified,15,812,3
+31-90 days,128,HPD,Bronx,410,18663,3
+31-90 days,128,HPD,Brooklyn,639,33729,3
+31-90 days,128,HPD,Manhattan,525,27430,3
+31-90 days,128,HPD,Queens,206,11118,3
+31-90 days,128,HPD,Staten Island,13,640,3
+31-90 days,130,DOHMH,Bronx,2,168,3
+31-90 days,130,DOHMH,Brooklyn,1,40,3
+31-90 days,132,DOB,Bronx,20,1058,3
+31-90 days,132,DOB,Brooklyn,53,2954,3
+31-90 days,132,DOB,Manhattan,12,615,3
+31-90 days,132,DOB,Queens,51,3076,3
+31-90 days,132,DOB,Staten Island,15,838,3
+31-90 days,132,HPD,Bronx,667,33333,3
+31-90 days,132,HPD,Brooklyn,793,42971,3
+31-90 days,132,HPD,Manhattan,829,44174,3
+31-90 days,132,HPD,Queens,304,16487,3
+31-90 days,132,HPD,Staten Island,28,1327,3
+31-90 days,133,DOHMH,Queens,1,57,3
+31-90 days,133,DOHMH,Staten Island,1,45,3
+31-90 days,135,OTI,Bronx,2,94,3
+31-90 days,140,DSNY,Brooklyn,2,76,3
+31-90 days,140,DSNY,Unspecified,2,106,3
+31-90 days,142,DOHMH,Bronx,11,645,3
+31-90 days,142,DOHMH,Brooklyn,249,15029,3
+31-90 days,142,DOHMH,Manhattan,86,4663,3
+31-90 days,142,DOHMH,Queens,236,13715,3
+31-90 days,142,DOHMH,Staten Island,35,2140,3
+31-90 days,143,DPR,Bronx,167,10598,3
+31-90 days,143,DPR,Brooklyn,591,37314,3
+31-90 days,143,DPR,Manhattan,58,3596,3
+31-90 days,143,DPR,Queens,598,37837,3
+31-90 days,143,DPR,Staten Island,274,16926,3
+31-90 days,143,DPR,Unspecified,8,445,3
+31-90 days,144,HPD,Bronx,94,4779,3
+31-90 days,144,HPD,Brooklyn,156,8876,3
+31-90 days,144,HPD,Manhattan,134,7445,3
+31-90 days,144,HPD,Queens,79,4323,3
+31-90 days,144,HPD,Staten Island,7,349,3
+31-90 days,145,DSNY,Bronx,1,83,3
+31-90 days,145,DSNY,Brooklyn,3,166,3
+31-90 days,149,DEP,Bronx,72,4206,3
+31-90 days,149,DEP,Brooklyn,155,9748,3
+31-90 days,149,DEP,Manhattan,66,3749,3
+31-90 days,149,DEP,Queens,122,7191,3
+31-90 days,149,DEP,Staten Island,29,1711,3
+31-90 days,150,DOT,Bronx,17,1052,3
+31-90 days,150,DOT,Brooklyn,30,1630,3
+31-90 days,150,DOT,Manhattan,31,1684,3
+31-90 days,150,DOT,Queens,35,2258,3
+31-90 days,150,DOT,Staten Island,9,616,3
+31-90 days,151,DOHMH,Bronx,96,4249,3
+31-90 days,151,DOHMH,Brooklyn,175,8204,3
+31-90 days,151,DOHMH,Manhattan,108,4659,3
+31-90 days,151,DOHMH,Queens,107,4789,3
+31-90 days,151,DOHMH,Staten Island,9,397,3
+31-90 days,154,DOB,Queens,1,74,3
+31-90 days,154,DOB,Staten Island,1,46,3
+31-90 days,155,DOB,Brooklyn,4,303,3
+31-90 days,156,DOB,Bronx,13,711,3
+31-90 days,156,DOB,Brooklyn,80,4628,3
+31-90 days,156,DOB,Manhattan,115,6539,3
+31-90 days,156,DOB,Queens,36,2180,3
+31-90 days,156,DOB,Staten Island,7,372,3
+31-90 days,156,DOB,Unspecified,1,64,3
+31-90 days,158,DOHMH,Bronx,8,623,3
+31-90 days,158,DOHMH,Manhattan,1,74,3
+31-90 days,158,DOHMH,Staten Island,1,70,3
+31-90 days,159,DOT,Bronx,29,1576,3
+31-90 days,159,DOT,Brooklyn,391,24253,3
+31-90 days,159,DOT,Manhattan,70,4475,3
+31-90 days,159,DOT,Queens,95,5998,3
+31-90 days,159,DOT,Staten Island,31,1749,3
+31-90 days,159,DOT,Unspecified,1,34,3
+31-90 days,160,DOT,Bronx,398,18753,3
+31-90 days,160,DOT,Brooklyn,373,20752,3
+31-90 days,160,DOT,Manhattan,352,18202,3
+31-90 days,160,DOT,Queens,286,16417,3
+31-90 days,160,DOT,Staten Island,662,44268,3
+31-90 days,160,DOT,Unspecified,23,1391,3
+31-90 days,161,DOT,Bronx,11,672,3
+31-90 days,161,DOT,Brooklyn,36,2120,3
+31-90 days,161,DOT,Manhattan,16,936,3
+31-90 days,161,DOT,Queens,47,2613,3
+31-90 days,161,DOT,Staten Island,2,119,3
+31-90 days,162,DOT,Bronx,6,386,3
+31-90 days,162,DOT,Brooklyn,9,498,3
+31-90 days,162,DOT,Manhattan,6,288,3
+31-90 days,162,DOT,Queens,4,225,3
+31-90 days,162,DOT,Staten Island,4,224,3
+31-90 days,163,DOT,Bronx,15,856,3
+31-90 days,163,DOT,Brooklyn,29,1798,3
+31-90 days,163,DOT,Manhattan,14,786,3
+31-90 days,163,DOT,Queens,53,3171,3
+31-90 days,163,DOT,Staten Island,5,271,3
+31-90 days,164,DSNY,Brooklyn,1,54,3
+31-90 days,164,DSNY,Queens,1,69,3
+31-90 days,164,DSNY,Unspecified,1,81,3
+31-90 days,166,DOHMH,Bronx,2,82,3
+31-90 days,166,DOHMH,Brooklyn,6,283,3
+31-90 days,166,DOHMH,Manhattan,4,205,3
+31-90 days,166,DOHMH,Queens,11,491,3
+31-90 days,167,TLC,Bronx,10,477,3
+31-90 days,167,TLC,Brooklyn,50,2935,3
+31-90 days,167,TLC,Manhattan,828,50524,3
+31-90 days,167,TLC,Queens,695,43074,3
+31-90 days,167,TLC,Staten Island,1,35,3
+31-90 days,167,TLC,Unspecified,65,4224,3
+31-90 days,168,TLC,Manhattan,11,694,3
+31-90 days,168,TLC,Queens,2,139,3
+31-90 days,168,TLC,Staten Island,1,62,3
+31-90 days,168,TLC,Unspecified,1,31,3
+31-90 days,169,TLC,Manhattan,1,84,3
+31-90 days,170,TLC,Brooklyn,4,237,3
+31-90 days,170,TLC,Manhattan,65,3833,3
+31-90 days,170,TLC,Queens,40,2114,3
+31-90 days,170,TLC,Unspecified,4,179,3
+31-90 days,171,DOHMH,Bronx,4,202,3
+31-90 days,171,DOHMH,Brooklyn,16,985,3
+31-90 days,171,DOHMH,Manhattan,3,174,3
+31-90 days,171,DOHMH,Queens,3,154,3
+31-90 days,171,DOHMH,Staten Island,1,63,3
+31-90 days,173,DOT,Bronx,10,520,3
+31-90 days,173,DOT,Brooklyn,65,3776,3
+31-90 days,173,DOT,Manhattan,59,3616,3
+31-90 days,173,DOT,Queens,50,2749,3
+31-90 days,173,DOT,Staten Island,27,1592,3
+31-90 days,173,DOT,Unspecified,2,135,3
+31-90 days,176,DOT,Manhattan,1,68,3
+31-90 days,177,DOHMH,Brooklyn,3,116,3
+31-90 days,177,DOHMH,Manhattan,1,36,3
+31-90 days,177,DOHMH,Queens,2,141,3
+31-90 days,179,DOHMH,Bronx,2,142,3
+31-90 days,179,DOHMH,Brooklyn,20,1041,3
+31-90 days,179,DOHMH,Manhattan,5,343,3
+31-90 days,179,DOHMH,Queens,23,1390,3
+31-90 days,179,DOHMH,Staten Island,9,534,3
+31-90 days,180,HPD,Bronx,1126,56055,3
+31-90 days,180,HPD,Brooklyn,1991,107090,3
+31-90 days,180,HPD,Manhattan,1864,101083,3
+31-90 days,180,HPD,Queens,782,41488,3
+31-90 days,180,HPD,Staten Island,33,1862,3
+31-90 days,181,DOHMH,Brooklyn,5,310,3
+31-90 days,181,DOHMH,Manhattan,3,152,3
+31-90 days,181,DOHMH,Queens,30,1908,3
+31-90 days,181,DOHMH,Staten Island,3,227,3
+31-90 days,182,DPR,Bronx,4,217,3
+31-90 days,182,DPR,Brooklyn,14,885,3
+31-90 days,182,DPR,Manhattan,8,534,3
+31-90 days,182,DPR,Queens,23,1374,3
+31-90 days,184,DSNY,Manhattan,1,61,3
+31-90 days,185,DPR,Bronx,2,102,3
+31-90 days,185,DPR,Brooklyn,3,207,3
+31-90 days,185,DPR,Manhattan,1,62,3
+31-90 days,186,DEP,Queens,7,273,3
+31-90 days,187,DEP,Bronx,1,45,3
+31-90 days,188,HPD,Bronx,359,15572,3
+31-90 days,188,HPD,Brooklyn,818,42991,3
+31-90 days,188,HPD,Manhattan,572,29457,3
+31-90 days,188,HPD,Queens,251,13209,3
+31-90 days,188,HPD,Staten Island,28,1209,3
+31-90 days,189,DEP,Bronx,33,2195,3
+31-90 days,189,DEP,Brooklyn,151,9108,3
+31-90 days,189,DEP,Manhattan,37,2177,3
+31-90 days,189,DEP,Queens,146,7672,3
+31-90 days,189,DEP,Staten Island,21,1214,3
+31-90 days,190,DEP,Brooklyn,4,229,3
+31-90 days,192,DOT,Brooklyn,1,43,3
+31-90 days,192,DOT,Manhattan,1,58,3
+31-90 days,194,DPR,Bronx,2,68,3
+31-90 days,194,DPR,Brooklyn,5,368,3
+31-90 days,194,DPR,Queens,19,1176,3
+31-90 days,194,DPR,Staten Island,1,36,3
+91+ days,1,DSNY,Brooklyn,3,726,4
+91+ days,2,NYPD,Bronx,5,870,4
+91+ days,2,NYPD,Brooklyn,3,522,4
+91+ days,2,NYPD,Manhattan,1,175,4
+91+ days,2,NYPD,Queens,15,2612,4
+91+ days,2,NYPD,Staten Island,5,871,4
+91+ days,4,DEP,Bronx,5,904,4
+91+ days,4,DEP,Brooklyn,40,5832,4
+91+ days,4,DEP,Manhattan,382,55829,4
+91+ days,4,DEP,Queens,6,946,4
+91+ days,4,DEP,Staten Island,1,139,4
+91+ days,4,DEP,Unspecified,1,302,4
+91+ days,6,DPR,Bronx,1,162,4
+91+ days,6,DPR,Brooklyn,17,2747,4
+91+ days,6,DPR,Manhattan,19,2354,4
+91+ days,6,DPR,Queens,19,2755,4
+91+ days,7,NYPD,Queens,1,174,4
+91+ days,8,HPD,Bronx,307,64418,4
+91+ days,8,HPD,Brooklyn,241,50642,4
+91+ days,8,HPD,Manhattan,213,43648,4
+91+ days,8,HPD,Queens,113,23437,4
+91+ days,8,HPD,Staten Island,8,1378,4
+91+ days,9,DOHMH,Brooklyn,2,619,4
+91+ days,9,DOHMH,Manhattan,1,330,4
+91+ days,9,DOHMH,Queens,5,1787,4
+91+ days,10,DOHMH,Bronx,8,1359,4
+91+ days,10,DOHMH,Brooklyn,9,1535,4
+91+ days,10,DOHMH,Manhattan,15,3852,4
+91+ days,10,DOHMH,Queens,1,201,4
+91+ days,10,DOHMH,Staten Island,2,325,4
+91+ days,11,DOT,Brooklyn,2,218,4
+91+ days,13,DOT,Brooklyn,9,1243,4
+91+ days,13,DOT,Manhattan,3,428,4
+91+ days,13,DOT,Queens,2,281,4
+91+ days,13,DOT,Staten Island,1,107,4
+91+ days,14,NYPD,Manhattan,1,174,4
+91+ days,15,NYPD,Bronx,4,696,4
+91+ days,15,NYPD,Brooklyn,19,3307,4
+91+ days,15,NYPD,Queens,29,5012,4
+91+ days,15,NYPD,Staten Island,4,697,4
+91+ days,16,DOB,Bronx,6,1579,4
+91+ days,16,DOB,Brooklyn,7,2221,4
+91+ days,16,DOB,Manhattan,2,229,4
+91+ days,16,DOB,Queens,3,787,4
+91+ days,17,DOB,Brooklyn,2,410,4
+91+ days,17,DOB,Manhattan,2,321,4
+91+ days,18,DOT,Bronx,2,403,4
+91+ days,18,DOT,Brooklyn,6,663,4
+91+ days,18,DOT,Manhattan,3,461,4
+91+ days,18,DOT,Queens,2,348,4
+91+ days,21,DOHMH,Bronx,7,1058,4
+91+ days,21,DOHMH,Brooklyn,8,1543,4
+91+ days,21,DOHMH,Manhattan,4,581,4
+91+ days,21,DOHMH,Queens,2,429,4
+91+ days,21,DOHMH,Staten Island,2,550,4
+91+ days,24,DOB,Bronx,171,25222,4
+91+ days,24,DOB,Brooklyn,992,170794,4
+91+ days,24,DOB,Manhattan,88,13202,4
+91+ days,24,DOB,Queens,3197,632470,4
+91+ days,24,DOB,Staten Island,198,30957,4
+91+ days,24,DOB,Unspecified,1,107,4
+91+ days,28,OOS,Bronx,95,12333,4
+91+ days,28,OOS,Brooklyn,51,5677,4
+91+ days,28,OOS,Manhattan,45,5192,4
+91+ days,28,OOS,Queens,59,7462,4
+91+ days,28,OOS,Staten Island,1,105,4
+91+ days,31,DOHMH,Bronx,251,62552,4
+91+ days,31,DOHMH,Brooklyn,330,77427,4
+91+ days,31,DOHMH,Manhattan,367,88529,4
+91+ days,31,DOHMH,Queens,183,43882,4
+91+ days,31,DOHMH,Staten Island,8,1817,4
+91+ days,33,DCWP,Bronx,2,221,4
+91+ days,33,DCWP,Brooklyn,9,1223,4
+91+ days,33,DCWP,Manhattan,7,1526,4
+91+ days,33,DCWP,Queens,7,947,4
+91+ days,33,DCWP,Staten Island,1,192,4
+91+ days,34,DOHMH,Bronx,5,637,4
+91+ days,34,DOHMH,Manhattan,9,1265,4
+91+ days,36,DOT,Bronx,5,1004,4
+91+ days,36,DOT,Brooklyn,5,627,4
+91+ days,36,DOT,Manhattan,5,957,4
+91+ days,36,DOT,Queens,14,2013,4
+91+ days,36,DOT,Staten Island,5,782,4
+91+ days,37,DPR,Bronx,256,49243,4
+91+ days,37,DPR,Brooklyn,2505,451306,4
+91+ days,37,DPR,Manhattan,118,20590,4
+91+ days,37,DPR,Queens,2842,495934,4
+91+ days,37,DPR,Staten Island,600,112539,4
+91+ days,37,DPR,Unspecified,17,3153,4
+91+ days,39,DSNY,Bronx,3,864,4
+91+ days,39,DSNY,Brooklyn,8,1707,4
+91+ days,39,DSNY,Manhattan,5,1011,4
+91+ days,39,DSNY,Queens,6,1334,4
+91+ days,39,DSNY,Unspecified,3,453,4
+91+ days,40,DPR,Bronx,92,16867,4
+91+ days,40,DPR,Brooklyn,787,148500,4
+91+ days,40,DPR,Manhattan,84,13315,4
+91+ days,40,DPR,Queens,1314,242713,4
+91+ days,40,DPR,Staten Island,204,36112,4
+91+ days,40,DPR,Unspecified,15,2880,4
+91+ days,44,DOB,Brooklyn,6,1863,4
+91+ days,44,DOB,Manhattan,1,301,4
+91+ days,44,DOB,Queens,6,891,4
+91+ days,44,DOB,Staten Island,2,561,4
+91+ days,45,DSNY,Bronx,3,956,4
+91+ days,45,DSNY,Brooklyn,7,2250,4
+91+ days,45,DSNY,Manhattan,1,116,4
+91+ days,45,DSNY,Queens,9,2884,4
+91+ days,45,DSNY,Staten Island,1,320,4
+91+ days,46,DSNY,Bronx,515,142596,4
+91+ days,46,DSNY,Brooklyn,153,31642,4
+91+ days,46,DSNY,Manhattan,21,5598,4
+91+ days,46,DSNY,Queens,272,55284,4
+91+ days,46,DSNY,Staten Island,170,37915,4
+91+ days,47,NYPD,Brooklyn,1,174,4
+91+ days,48,HPD,Bronx,364,84757,4
+91+ days,48,HPD,Brooklyn,259,62311,4
+91+ days,48,HPD,Manhattan,367,88054,4
+91+ days,48,HPD,Queens,117,26122,4
+91+ days,48,HPD,Staten Island,13,2817,4
+91+ days,49,NYPD,Brooklyn,1,174,4
+91+ days,49,NYPD,Manhattan,4,696,4
+91+ days,50,DOHMH,Bronx,1,220,4
+91+ days,50,DOHMH,Brooklyn,3,743,4
+91+ days,50,DOHMH,Manhattan,4,962,4
+91+ days,50,DOHMH,Queens,4,1175,4
+91+ days,51,NYPD,Bronx,2,349,4
+91+ days,51,NYPD,Manhattan,2,348,4
+91+ days,51,NYPD,Queens,2,348,4
+91+ days,52,DEP,Unspecified,6,821,4
+91+ days,54,DSNY,Queens,1,97,4
+91+ days,56,HPD,Bronx,261,59521,4
+91+ days,56,HPD,Brooklyn,266,62269,4
+91+ days,56,HPD,Manhattan,209,46467,4
+91+ days,56,HPD,Queens,119,24920,4
+91+ days,56,HPD,Staten Island,12,2216,4
+91+ days,57,DOB,Bronx,5,1474,4
+91+ days,57,DOB,Brooklyn,16,3001,4
+91+ days,57,DOB,Queens,13,3088,4
+91+ days,57,DOB,Staten Island,1,321,4
+91+ days,58,DOB,Bronx,11,1288,4
+91+ days,58,DOB,Brooklyn,5,500,4
+91+ days,58,DOB,Manhattan,10,1523,4
+91+ days,58,DOB,Queens,3,342,4
+91+ days,58,HPD,Bronx,25,5494,4
+91+ days,58,HPD,Brooklyn,18,3958,4
+91+ days,58,HPD,Manhattan,14,3414,4
+91+ days,58,HPD,Queens,6,817,4
+91+ days,58,HPD,Staten Island,1,115,4
+91+ days,59,DOB,Bronx,1,93,4
+91+ days,59,DOB,Brooklyn,3,494,4
+91+ days,59,DOB,Queens,3,600,4
+91+ days,60,DHS,Bronx,13,1925,4
+91+ days,60,DHS,Brooklyn,257,46403,4
+91+ days,60,DHS,Manhattan,1730,299943,4
+91+ days,60,DHS,Queens,93,15990,4
+91+ days,60,DHS,Staten Island,4,670,4
+91+ days,60,NYPD,Manhattan,3,522,4
+91+ days,60,NYPD,Staten Island,1,174,4
+91+ days,63,TLC,Brooklyn,1,196,4
+91+ days,64,HPD,Bronx,159,37824,4
+91+ days,64,HPD,Brooklyn,130,29270,4
+91+ days,64,HPD,Manhattan,169,35855,4
+91+ days,64,HPD,Queens,61,12324,4
+91+ days,64,HPD,Staten Island,6,1859,4
+91+ days,66,DOHMH,Bronx,4,1477,4
+91+ days,66,DOHMH,Brooklyn,6,1794,4
+91+ days,66,DOHMH,Manhattan,19,6310,4
+91+ days,66,DOHMH,Queens,4,1196,4
+91+ days,67,TLC,Bronx,605,132844,4
+91+ days,67,TLC,Brooklyn,2691,505893,4
+91+ days,67,TLC,Manhattan,4788,971182,4
+91+ days,67,TLC,Queens,1582,321794,4
+91+ days,67,TLC,Staten Island,77,17991,4
+91+ days,67,TLC,Unspecified,204,39861,4
+91+ days,68,TLC,Bronx,40,8477,4
+91+ days,68,TLC,Brooklyn,237,42090,4
+91+ days,68,TLC,Manhattan,114,22123,4
+91+ days,68,TLC,Queens,151,33689,4
+91+ days,68,TLC,Staten Island,9,2539,4
+91+ days,68,TLC,Unspecified,28,6558,4
+91+ days,69,TLC,Bronx,1,242,4
+91+ days,69,TLC,Brooklyn,3,941,4
+91+ days,69,TLC,Manhattan,44,11485,4
+91+ days,69,TLC,Queens,8,1464,4
+91+ days,69,TLC,Unspecified,3,771,4
+91+ days,70,HPD,Bronx,362,84155,4
+91+ days,70,HPD,Brooklyn,303,62264,4
+91+ days,70,HPD,Manhattan,383,95071,4
+91+ days,70,HPD,Queens,244,40154,4
+91+ days,70,HPD,Staten Island,6,1632,4
+91+ days,71,DOB,Bronx,87,14305,4
+91+ days,71,DOB,Brooklyn,584,104162,4
+91+ days,71,DOB,Manhattan,38,5772,4
+91+ days,71,DOB,Queens,751,153658,4
+91+ days,71,DOB,Staten Island,143,25680,4
+91+ days,71,DOB,Unspecified,1,121,4
+91+ days,72,DSNY,Bronx,12,2141,4
+91+ days,72,DSNY,Brooklyn,98,24375,4
+91+ days,72,DSNY,Manhattan,35,8833,4
+91+ days,72,DSNY,Queens,18,4414,4
+91+ days,72,DSNY,Staten Island,8,1504,4
+91+ days,72,NYPD,Staten Island,1,174,4
+91+ days,73,DEP,Bronx,4,682,4
+91+ days,73,DEP,Brooklyn,49,8618,4
+91+ days,73,DEP,Manhattan,4,548,4
+91+ days,73,DEP,Queens,60,9206,4
+91+ days,73,DEP,Staten Island,1,111,4
+91+ days,74,TLC,Bronx,3,532,4
+91+ days,74,TLC,Brooklyn,6,1507,4
+91+ days,74,TLC,Manhattan,6,1552,4
+91+ days,74,TLC,Queens,21,6499,4
+91+ days,74,TLC,Unspecified,2,579,4
+91+ days,75,TLC,Brooklyn,6,1907,4
+91+ days,75,TLC,Manhattan,2,617,4
+91+ days,75,TLC,Queens,8,2381,4
+91+ days,76,DOHMH,Bronx,58,8686,4
+91+ days,76,DOHMH,Brooklyn,105,16722,4
+91+ days,76,DOHMH,Manhattan,27,5154,4
+91+ days,76,DOHMH,Queens,84,14082,4
+91+ days,76,DOHMH,Staten Island,31,6043,4
+91+ days,77,DEP,Bronx,1,101,4
+91+ days,77,DEP,Brooklyn,2,255,4
+91+ days,77,DEP,Manhattan,1,124,4
+91+ days,77,DEP,Staten Island,1,124,4
+91+ days,78,DEP,Brooklyn,3,500,4
+91+ days,78,DEP,Staten Island,1,162,4
+91+ days,79,HPD,Bronx,6430,1934518,4
+91+ days,79,HPD,Brooklyn,1713,468728,4
+91+ days,79,HPD,Manhattan,3020,902964,4
+91+ days,79,HPD,Queens,881,259512,4
+91+ days,79,HPD,Staten Island,30,8638,4
+91+ days,80,DOT,Bronx,3,330,4
+91+ days,80,DOT,Brooklyn,7,882,4
+91+ days,80,DOT,Manhattan,7,918,4
+91+ days,80,DOT,Queens,7,965,4
+91+ days,80,DSNY,Staten Island,1,119,4
+91+ days,82,DOT,Brooklyn,1,125,4
+91+ days,82,DOT,Queens,2,230,4
+91+ days,84,DHS,Bronx,10,2551,4
+91+ days,84,DHS,Brooklyn,7,1866,4
+91+ days,84,DHS,Manhattan,33,8792,4
+91+ days,84,DHS,Queens,7,1907,4
+91+ days,85,DOHMH,Brooklyn,2,252,4
+91+ days,85,DOHMH,Manhattan,1,190,4
+91+ days,85,DOHMH,Queens,1,264,4
+91+ days,86,DOHMH,Brooklyn,1,118,4
+91+ days,87,DSNY,Bronx,64,13378,4
+91+ days,87,DSNY,Brooklyn,59,13460,4
+91+ days,87,DSNY,Manhattan,10,1784,4
+91+ days,87,DSNY,Queens,93,21562,4
+91+ days,87,DSNY,Staten Island,54,13704,4
+91+ days,88,NYPD,Bronx,1,174,4
+91+ days,88,NYPD,Queens,3,522,4
+91+ days,89,NYPD,Bronx,21,3593,4
+91+ days,89,NYPD,Brooklyn,30,5220,4
+91+ days,89,NYPD,Manhattan,7,1218,4
+91+ days,89,NYPD,Queens,54,9418,4
+91+ days,89,NYPD,Staten Island,10,1742,4
+91+ days,91,DPR,Bronx,99,17592,4
+91+ days,91,DPR,Brooklyn,241,46883,4
+91+ days,91,DPR,Manhattan,79,13058,4
+91+ days,91,DPR,Queens,416,73138,4
+91+ days,91,DPR,Staten Island,18,2943,4
+91+ days,91,DPR,Unspecified,4,552,4
+91+ days,92,DSNY,Bronx,4,1068,4
+91+ days,92,DSNY,Brooklyn,8,2136,4
+91+ days,92,DSNY,Queens,12,3179,4
+91+ days,92,DSNY,Staten Island,3,621,4
+91+ days,93,DOHMH,Bronx,4,1228,4
+91+ days,93,DOHMH,Brooklyn,4,1095,4
+91+ days,93,DOHMH,Manhattan,2,700,4
+91+ days,93,DOHMH,Queens,3,959,4
+91+ days,93,DOHMH,Staten Island,1,334,4
+91+ days,94,DOHMH,Bronx,9,1408,4
+91+ days,94,DOHMH,Brooklyn,11,2685,4
+91+ days,94,DOHMH,Manhattan,8,2346,4
+91+ days,94,DOHMH,Queens,4,953,4
+91+ days,94,DOHMH,Staten Island,2,407,4
+91+ days,95,DEP,Bronx,3,502,4
+91+ days,95,DEP,Brooklyn,14,3298,4
+91+ days,95,DEP,Manhattan,2,789,4
+91+ days,95,DEP,Queens,5,973,4
+91+ days,95,DEP,Staten Island,18,3434,4
+91+ days,97,DOB,Brooklyn,5,936,4
+91+ days,97,DOB,Queens,3,852,4
+91+ days,97,DOB,Staten Island,1,118,4
+91+ days,98,DEP,Bronx,5,1147,4
+91+ days,98,DEP,Brooklyn,23,4948,4
+91+ days,98,DEP,Manhattan,12,2194,4
+91+ days,98,DEP,Queens,24,4428,4
+91+ days,98,DEP,Staten Island,2,520,4
+91+ days,98,DEP,Unspecified,3,752,4
+91+ days,100,DOHMH,Queens,1,187,4
+91+ days,101,OTI,Bronx,1,221,4
+91+ days,101,OTI,Manhattan,6,1559,4
+91+ days,102,DSNY,Bronx,1,136,4
+91+ days,102,DSNY,Unspecified,1,112,4
+91+ days,103,DSNY,Manhattan,1,141,4
+91+ days,105,DSNY,Bronx,190,36164,4
+91+ days,105,DSNY,Brooklyn,502,97982,4
+91+ days,105,DSNY,Manhattan,136,27032,4
+91+ days,105,DSNY,Queens,400,76870,4
+91+ days,105,DSNY,Staten Island,169,31439,4
+91+ days,106,DPR,Bronx,43,9850,4
+91+ days,106,DPR,Brooklyn,822,153037,4
+91+ days,106,DPR,Manhattan,691,93382,4
+91+ days,106,DPR,Queens,1973,332797,4
+91+ days,106,DPR,Staten Island,6,1708,4
+91+ days,106,DPR,Unspecified,3,744,4
+91+ days,110,DOHMH,Brooklyn,1,185,4
+91+ days,112,DPR,Bronx,36,7437,4
+91+ days,112,DPR,Brooklyn,214,40929,4
+91+ days,112,DPR,Manhattan,55,10185,4
+91+ days,112,DPR,Queens,204,39534,4
+91+ days,112,DPR,Staten Island,51,10184,4
+91+ days,113,DEP,Bronx,7,1347,4
+91+ days,113,DEP,Brooklyn,17,2668,4
+91+ days,113,DEP,Manhattan,18,2680,4
+91+ days,113,DEP,Queens,9,1232,4
+91+ days,113,DEP,Staten Island,3,528,4
+91+ days,114,NYPD,Bronx,1,174,4
+91+ days,114,NYPD,Brooklyn,5,870,4
+91+ days,114,NYPD,Manhattan,4,754,4
+91+ days,114,NYPD,Queens,2,551,4
+91+ days,114,NYPD,Staten Island,1,174,4
+91+ days,115,EDC,Bronx,57,12174,4
+91+ days,115,EDC,Brooklyn,1960,568642,4
+91+ days,115,EDC,Manhattan,6024,1780671,4
+91+ days,115,EDC,Queens,526,148195,4
+91+ days,115,EDC,Staten Island,76,21792,4
+91+ days,117,NYPD,Bronx,2,348,4
+91+ days,117,NYPD,Manhattan,1,175,4
+91+ days,118,NYPD,Bronx,84,24281,4
+91+ days,118,NYPD,Brooklyn,23,3959,4
+91+ days,118,NYPD,Manhattan,19,3248,4
+91+ days,118,NYPD,Queens,19,3307,4
+91+ days,119,NYPD,Bronx,63,10946,4
+91+ days,119,NYPD,Brooklyn,16,2673,4
+91+ days,119,NYPD,Manhattan,14,2337,4
+91+ days,119,NYPD,Queens,11,1941,4
+91+ days,119,NYPD,Staten Island,1,174,4
+91+ days,120,NYPD,Bronx,8,1395,4
+91+ days,120,NYPD,Brooklyn,1,174,4
+91+ days,120,NYPD,Manhattan,3,522,4
+91+ days,120,NYPD,Queens,3,522,4
+91+ days,120,NYPD,Staten Island,1,174,4
+91+ days,121,NYPD,Bronx,4,696,4
+91+ days,121,NYPD,Brooklyn,2,348,4
+91+ days,121,NYPD,Queens,1,175,4
+91+ days,123,DSNY,Bronx,72,12898,4
+91+ days,123,DSNY,Brooklyn,69,11010,4
+91+ days,123,DSNY,Manhattan,18,3318,4
+91+ days,123,DSNY,Queens,100,16606,4
+91+ days,123,DSNY,Staten Island,135,22318,4
+91+ days,123,DSNY,Unspecified,1,195,4
+91+ days,125,DOT,Bronx,1,122,4
+91+ days,125,DOT,Brooklyn,8,1068,4
+91+ days,125,DOT,Manhattan,15,1902,4
+91+ days,126,HPD,Bronx,2,606,4
+91+ days,126,HPD,Manhattan,3,586,4
+91+ days,126,HPD,Queens,3,1034,4
+91+ days,127,DPR,Bronx,332,53669,4
+91+ days,127,DPR,Brooklyn,6097,1117631,4
+91+ days,127,DPR,Manhattan,164,26748,4
+91+ days,127,DPR,Queens,6172,1128714,4
+91+ days,127,DPR,Staten Island,390,69204,4
+91+ days,127,DPR,Unspecified,64,11660,4
+91+ days,128,HPD,Bronx,155,39889,4
+91+ days,128,HPD,Brooklyn,181,46194,4
+91+ days,128,HPD,Manhattan,180,37947,4
+91+ days,128,HPD,Queens,85,17625,4
+91+ days,128,HPD,Staten Island,3,450,4
+91+ days,129,NYPD,Brooklyn,1,174,4
+91+ days,129,NYPD,Manhattan,3,522,4
+91+ days,130,DOHMH,Manhattan,1,211,4
+91+ days,131,DEP,Bronx,1,285,4
+91+ days,131,DEP,Brooklyn,1,170,4
+91+ days,131,DEP,Manhattan,1,212,4
+91+ days,131,DEP,Queens,2,460,4
+91+ days,132,DOB,Bronx,20,3661,4
+91+ days,132,DOB,Brooklyn,88,15089,4
+91+ days,132,DOB,Manhattan,17,2435,4
+91+ days,132,DOB,Queens,87,17335,4
+91+ days,132,DOB,Staten Island,24,3348,4
+91+ days,132,HPD,Bronx,864,204216,4
+91+ days,132,HPD,Brooklyn,587,133720,4
+91+ days,132,HPD,Manhattan,713,172655,4
+91+ days,132,HPD,Queens,231,52682,4
+91+ days,132,HPD,Staten Island,22,5821,4
+91+ days,135,OTI,Bronx,1,309,4
+91+ days,138,DOB,Brooklyn,3,961,4
+91+ days,138,DOB,Queens,1,115,4
+91+ days,139,DSNY,Manhattan,1,240,4
+91+ days,140,DSNY,Bronx,1,265,4
+91+ days,140,DSNY,Brooklyn,1,376,4
+91+ days,140,DSNY,Manhattan,4,1101,4
+91+ days,140,DSNY,Queens,1,94,4
+91+ days,140,DSNY,Unspecified,1,393,4
+91+ days,142,DOHMH,Bronx,7,999,4
+91+ days,142,DOHMH,Brooklyn,194,26812,4
+91+ days,142,DOHMH,Manhattan,40,7233,4
+91+ days,142,DOHMH,Queens,249,35655,4
+91+ days,142,DOHMH,Staten Island,128,18738,4
+91+ days,143,DPR,Bronx,764,152015,4
+91+ days,143,DPR,Brooklyn,2466,549336,4
+91+ days,143,DPR,Manhattan,255,58988,4
+91+ days,143,DPR,Queens,2785,566823,4
+91+ days,143,DPR,Staten Island,1214,252939,4
+91+ days,143,DPR,Unspecified,61,11720,4
+91+ days,144,HPD,Bronx,106,24007,4
+91+ days,144,HPD,Brooklyn,106,23387,4
+91+ days,144,HPD,Manhattan,105,23319,4
+91+ days,144,HPD,Queens,45,8476,4
+91+ days,144,HPD,Staten Island,4,584,4
+91+ days,145,DSNY,Bronx,2,272,4
+91+ days,145,DSNY,Brooklyn,1,220,4
+91+ days,145,DSNY,Queens,4,1042,4
+91+ days,145,DSNY,Unspecified,6,1505,4
+91+ days,148,DEP,Bronx,96,25605,4
+91+ days,148,DEP,Brooklyn,117,29676,4
+91+ days,148,DEP,Manhattan,57,14063,4
+91+ days,148,DEP,Queens,170,44861,4
+91+ days,148,DEP,Staten Island,21,6304,4
+91+ days,149,DEP,Bronx,284,64622,4
+91+ days,149,DEP,Brooklyn,327,67008,4
+91+ days,149,DEP,Manhattan,218,42493,4
+91+ days,149,DEP,Queens,370,78494,4
+91+ days,149,DEP,Staten Island,80,17603,4
+91+ days,150,DOT,Bronx,40,7677,4
+91+ days,150,DOT,Brooklyn,48,8780,4
+91+ days,150,DOT,Manhattan,57,10921,4
+91+ days,150,DOT,Queens,46,7626,4
+91+ days,150,DOT,Staten Island,10,2006,4
+91+ days,151,DOHMH,Queens,1,384,4
+91+ days,152,DSNY,Bronx,7,2251,4
+91+ days,152,DSNY,Brooklyn,14,4592,4
+91+ days,152,DSNY,Manhattan,1,325,4
+91+ days,152,DSNY,Queens,88,28994,4
+91+ days,152,DSNY,Staten Island,3,935,4
+91+ days,152,DSNY,Unspecified,2,716,4
+91+ days,153,DOT,Bronx,33,11310,4
+91+ days,154,DOB,Queens,1,107,4
+91+ days,154,DOB,Staten Island,8,1768,4
+91+ days,155,DOB,Brooklyn,25,5613,4
+91+ days,156,DOB,Bronx,8,1463,4
+91+ days,156,DOB,Brooklyn,93,19208,4
+91+ days,156,DOB,Manhattan,119,19930,4
+91+ days,156,DOB,Queens,98,20177,4
+91+ days,156,DOB,Staten Island,9,1744,4
+91+ days,156,DOB,Unspecified,3,420,4
+91+ days,158,DOHMH,Bronx,10,1717,4
+91+ days,158,DOHMH,Brooklyn,15,2760,4
+91+ days,158,DOHMH,Manhattan,6,786,4
+91+ days,158,DOHMH,Queens,9,1373,4
+91+ days,158,DOHMH,Staten Island,2,289,4
+91+ days,159,DOT,Bronx,165,39486,4
+91+ days,159,DOT,Brooklyn,2460,512542,4
+91+ days,159,DOT,Manhattan,464,89833,4
+91+ days,159,DOT,Queens,4206,1163019,4
+91+ days,159,DOT,Staten Island,192,47685,4
+91+ days,159,DOT,Unspecified,9,2340,4
+91+ days,160,DOT,Bronx,467,104734,4
+91+ days,160,DOT,Brooklyn,1147,241152,4
+91+ days,160,DOT,Manhattan,468,109986,4
+91+ days,160,DOT,Queens,717,162163,4
+91+ days,160,DOT,Staten Island,821,117037,4
+91+ days,160,DOT,Unspecified,36,7838,4
+91+ days,161,DOT,Bronx,9,1329,4
+91+ days,161,DOT,Brooklyn,19,2814,4
+91+ days,161,DOT,Manhattan,14,2257,4
+91+ days,161,DOT,Queens,99,17108,4
+91+ days,161,DOT,Staten Island,1,144,4
+91+ days,162,DOT,Bronx,7,926,4
+91+ days,162,DOT,Brooklyn,10,1400,4
+91+ days,162,DOT,Manhattan,5,662,4
+91+ days,162,DOT,Queens,14,3076,4
+91+ days,162,DOT,Staten Island,2,211,4
+91+ days,163,DOT,Bronx,14,1686,4
+91+ days,163,DOT,Brooklyn,22,2719,4
+91+ days,163,DOT,Manhattan,4,502,4
+91+ days,163,DOT,Queens,138,23745,4
+91+ days,163,DOT,Staten Island,6,773,4
+91+ days,164,DSNY,Bronx,1,221,4
+91+ days,164,DSNY,Brooklyn,1,363,4
+91+ days,164,DSNY,Manhattan,20,3369,4
+91+ days,164,DSNY,Queens,1,254,4
+91+ days,164,DSNY,Unspecified,1,234,4
+91+ days,167,TLC,Bronx,45,9137,4
+91+ days,167,TLC,Brooklyn,166,36385,4
+91+ days,167,TLC,Manhattan,3656,797675,4
+91+ days,167,TLC,Queens,2830,613440,4
+91+ days,167,TLC,Staten Island,5,1231,4
+91+ days,167,TLC,Unspecified,176,33610,4
+91+ days,168,TLC,Brooklyn,1,96,4
+91+ days,168,TLC,Manhattan,2,232,4
+91+ days,169,TLC,Bronx,2,484,4
+91+ days,169,TLC,Queens,3,690,4
+91+ days,170,TLC,Bronx,1,236,4
+91+ days,170,TLC,Brooklyn,6,1665,4
+91+ days,170,TLC,Manhattan,146,39016,4
+91+ days,170,TLC,Queens,111,30628,4
+91+ days,170,TLC,Unspecified,9,2581,4
+91+ days,171,DOHMH,Bronx,24,5241,4
+91+ days,171,DOHMH,Brooklyn,32,6562,4
+91+ days,171,DOHMH,Manhattan,36,6778,4
+91+ days,171,DOHMH,Queens,34,8052,4
+91+ days,171,DOHMH,Staten Island,3,793,4
+91+ days,173,DOT,Bronx,134,39295,4
+91+ days,173,DOT,Brooklyn,962,313557,4
+91+ days,173,DOT,Manhattan,1154,365658,4
+91+ days,173,DOT,Queens,626,190409,4
+91+ days,173,DOT,Staten Island,36,8789,4
+91+ days,173,DOT,Unspecified,5,1644,4
+91+ days,176,DOT,Manhattan,2,289,4
+91+ days,177,DOHMH,Brooklyn,6,1404,4
+91+ days,177,DOHMH,Queens,3,751,4
+91+ days,177,DOHMH,Staten Island,2,402,4
+91+ days,179,DOHMH,Brooklyn,13,2075,4
+91+ days,179,DOHMH,Manhattan,1,295,4
+91+ days,179,DOHMH,Queens,35,4837,4
+91+ days,179,DOHMH,Staten Island,21,2889,4
+91+ days,180,HPD,Bronx,942,199687,4
+91+ days,180,HPD,Brooklyn,836,177951,4
+91+ days,180,HPD,Manhattan,671,138523,4
+91+ days,180,HPD,Queens,623,116840,4
+91+ days,180,HPD,Staten Island,31,6412,4
+91+ days,181,DOHMH,Brooklyn,10,1369,4
+91+ days,181,DOHMH,Manhattan,4,846,4
+91+ days,181,DOHMH,Queens,26,3426,4
+91+ days,181,DOHMH,Staten Island,9,1393,4
+91+ days,182,DPR,Bronx,11,1709,4
+91+ days,182,DPR,Brooklyn,76,15478,4
+91+ days,182,DPR,Manhattan,5,787,4
+91+ days,182,DPR,Queens,116,24085,4
+91+ days,182,DPR,Staten Island,1,97,4
+91+ days,183,NYPD,Brooklyn,1,174,4
+91+ days,185,DPR,Bronx,1,157,4
+91+ days,185,DPR,Brooklyn,3,430,4
+91+ days,185,DPR,Manhattan,3,396,4
+91+ days,185,DPR,Queens,6,1027,4
+91+ days,186,DEP,Brooklyn,1,118,4
+91+ days,186,DEP,Queens,1,128,4
+91+ days,186,DEP,Staten Island,1,393,4
+91+ days,187,DEP,Bronx,1,141,4
+91+ days,187,DEP,Manhattan,5,912,4
+91+ days,187,DEP,Staten Island,6,1978,4
+91+ days,188,HPD,Bronx,90,22497,4
+91+ days,188,HPD,Brooklyn,143,35096,4
+91+ days,188,HPD,Manhattan,132,25488,4
+91+ days,188,HPD,Queens,71,14855,4
+91+ days,188,HPD,Staten Island,3,958,4
+91+ days,189,DEP,Bronx,167,42886,4
+91+ days,189,DEP,Brooklyn,290,48460,4
+91+ days,189,DEP,Manhattan,104,21416,4
+91+ days,189,DEP,Queens,336,70379,4
+91+ days,189,DEP,Staten Island,50,12572,4
+91+ days,189,DEP,Unspecified,1,391,4
+91+ days,190,DEP,Bronx,1,232,4
+91+ days,190,DEP,Brooklyn,5,1255,4
+91+ days,190,DEP,Manhattan,1,144,4
+91+ days,190,DEP,Queens,1,385,4
+91+ days,190,DEP,Staten Island,1,132,4
+91+ days,191,DEP,Bronx,35,10694,4
+91+ days,191,DEP,Brooklyn,176,35368,4
+91+ days,191,DEP,Manhattan,21,5436,4
+91+ days,191,DEP,Queens,175,52248,4
+91+ days,191,DEP,Staten Island,5,1639,4
+91+ days,194,DPR,Bronx,10,1655,4
+91+ days,194,DPR,Brooklyn,90,16913,4
+91+ days,194,DPR,Manhattan,5,1002,4
+91+ days,194,DPR,Queens,87,14563,4
+91+ days,194,DPR,Staten Island,11,2298,4

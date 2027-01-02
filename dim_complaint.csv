@@ -1,0 +1,196 @@
+ComplaintKey,ComplaintType,Category
+1,Abandoned Bike,Parking & Vehicles
+2,Abandoned Vehicle,Parking & Vehicles
+3,Ahv Inspection Unit,Other
+4,Air Quality,Environmental Health
+5,Animal Facility - No Permit,Animals & Pests
+6,Animal In A Park,Animals & Pests
+7,Animal-Abuse,Animals & Pests
+8,Appliance,Housing Conditions
+9,Asbestos,Environmental Health
+10,Beach/Pool/Sauna Complaint,Other
+11,Bench,Other
+12,Best/Site Safety,Housing Conditions
+13,Bike Rack,Parking & Vehicles
+14,Bike/Roller/Skate,Parking & Vehicles
+15,Blocked Driveway,Parking & Vehicles
+16,Boilers,Other
+17,Borough Office,Other
+18,Bridge Condition,Streets & Sidewalks
+19,Broken Parking Meter,Parking & Vehicles
+20,Building Condition,Buildings & Permits
+21,Building Drinking Water Tank,Water & Sewer
+22,Building Marshal'S Office,Buildings & Permits
+23,Building Marshals Office,Buildings & Permits
+24,Building/Use,Buildings & Permits
+25,Bus Stop Shelter Complaint,Streets & Sidewalks
+26,Bus Stop Shelter Placement,Streets & Sidewalks
+27,Calorie Labeling,Other
+28,Cannabis Retailer,Consumer & Business
+29,Citi Bike,Parking & Vehicles
+30,Commercial Disposal Complaint,Sanitation & Litter
+31,Construction Lead Dust,Environmental Health
+32,Construction Safety Enforcement,Housing Conditions
+33,Consumer Complaint,Consumer & Business
+34,Cooling Tower,Other
+35,Cranes And Derricks,Other
+36,Curb Condition,Streets & Sidewalks
+37,Damaged Tree,Trees & Parks
+38,Day Care,Other
+39,Dead Animal,Animals & Pests
+40,Dead/Dying Tree,Trees & Parks
+41,Dep Highway Condition,Streets & Sidewalks
+42,Dep Sidewalk Condition,Streets & Sidewalks
+43,Dep Street Condition,Streets & Sidewalks
+44,Dept Of Investigations,Other
+45,Derelict Vehicles,Parking & Vehicles
+46,Dirty Condition,Sanitation & Litter
+47,Disorderly Youth,Public Safety & Conduct
+48,Door/Window,Housing Conditions
+49,Drinking,Public Safety & Conduct
+50,Drinking Water,Water & Sewer
+51,Drug Activity,Public Safety & Conduct
+52,Dry Weather Discharge,Other
+53,Dsny Internal,Other
+54,Dumpster Complaint,Other
+55,E-Scooter,Other
+56,Electric,Housing Conditions
+57,Electrical,Housing Conditions
+58,Elevator,Housing Conditions
+59,Emergency Response Team (Ert),Other
+60,Encampment,Homelessness
+61,Ferry Complaint,Other
+62,Ferry Inquiry,Other
+63,Fhv Licensee Complaint,Other
+64,Flooring/Stairs,Housing Conditions
+65,Food Establishment,Consumer & Business
+66,Food Poisoning,Consumer & Business
+67,For Hire Vehicle Complaint,Parking & Vehicles
+68,For Hire Vehicle Report,Parking & Vehicles
+69,Found Property,Other
+70,General,Housing Conditions
+71,General Construction/Plumbing,Housing Conditions
+72,Graffiti,Sanitation & Litter
+73,Green Infrastructure,Other
+74,Green Taxi Complaint,Parking & Vehicles
+75,Green Taxi Report,Parking & Vehicles
+76,Harboring Bees/Wasps,Other
+77,Hazardous Material,Environmental Health
+78,Hazardous Materials,Environmental Health
+79,Heat/Hot Water,Heat & Hot Water
+80,Highway Condition,Streets & Sidewalks
+81,Highway Sign - Damaged,Streets & Sidewalks
+82,Highway Sign - Dangling,Streets & Sidewalks
+83,Highway Sign - Missing,Streets & Sidewalks
+84,Homeless Person Assistance,Homelessness
+85,Illegal Animal Kept As Pet,Animals & Pests
+86,Illegal Animal Sold,Animals & Pests
+87,Illegal Dumping,Sanitation & Litter
+88,Illegal Fireworks,Public Safety & Conduct
+89,Illegal Parking,Parking & Vehicles
+90,Illegal Posting,Consumer & Business
+91,Illegal Tree Damage,Trees & Parks
+92,Incorrect Data,Other
+93,Indoor Air Quality,Environmental Health
+94,Indoor Sewage,Other
+95,Industrial Waste,Sanitation & Litter
+96,Institution Disposal Complaint,Sanitation & Litter
+97,Investigations And Discipline (Iad),Other
+98,Lead,Environmental Health
+99,Leaning Bar,Other
+100,Lifeguard,Other
+101,Linknyc,Other
+102,Litter Basket Complaint,Sanitation & Litter
+103,Litter Basket Request,Sanitation & Litter
+104,Lost Property,Public Safety & Conduct
+105,Lot Condition,Other
+106,Maintenance Or Facility,Trees & Parks
+107,Missed Collection,Sanitation & Litter
+108,Mobile Food Vendor,Consumer & Business
+109,Mold,Housing Conditions
+110,Mosquitoes,Animals & Pests
+111,Municipal Parking Facility,Parking & Vehicles
+112,New Tree Request,Trees & Parks
+113,Noise,Noise
+114,Noise - Commercial,Noise
+115,Noise - Helicopter,Noise
+116,Noise - House Of Worship,Noise
+117,Noise - Park,Noise
+118,Noise - Residential,Noise
+119,Noise - Street/Sidewalk,Noise
+120,Noise - Vehicle,Noise
+121,Non-Emergency Police Matter,Public Safety & Conduct
+122,Non-Residential Heat,Other
+123,Obstruction,Streets & Sidewalks
+124,Oil Or Gas Spill,Other
+125,Outdoor Dining,Consumer & Business
+126,Outside Building,Housing Conditions
+127,Overgrown Tree/Branches,Trees & Parks
+128,Paint/Plaster,Housing Conditions
+129,Panhandling,Public Safety & Conduct
+130,Pet Sale,Other
+131,Plant,Trees & Parks
+132,Plumbing,Housing Conditions
+133,Poison Ivy,Other
+134,Posting Advertisement,Other
+135,Public Payphone Complaint,Other
+136,Public Toilet,Other
+137,Radioactive Material,Other
+138,Real Time Enforcement,Other
+139,Recycling Basket Complaint,Sanitation & Litter
+140,Residential Disposal Complaint,Sanitation & Litter
+141,Retailer Complaint,Other
+142,Rodent,Animals & Pests
+143,Root/Sewer/Sidewalk Condition,Streets & Sidewalks
+144,Safety,Housing Conditions
+145,Sanitation Worker Or Vehicle Complaint,Parking & Vehicles
+146,Scaffold Safety,Housing Conditions
+147,School Maintenance,Other
+148,Sewer,Water & Sewer
+149,Sewer Maintenance,Water & Sewer
+150,Sidewalk Condition,Streets & Sidewalks
+151,Smoking Or Vaping,Consumer & Business
+152,Snow Or Ice,Sanitation & Litter
+153,Snw,Other
+154,Special Natural Area District (Snad),Other
+155,Special Operations,Other
+156,Special Projects Inspection Team (Spit),Other
+157,Squeegee,Other
+158,Standing Water,Water & Sewer
+159,Street Condition,Streets & Sidewalks
+160,Street Light Condition,Streets & Sidewalks
+161,Street Sign - Damaged,Streets & Sidewalks
+162,Street Sign - Dangling,Streets & Sidewalks
+163,Street Sign - Missing,Streets & Sidewalks
+164,Street Sweeping Complaint,Sanitation & Litter
+165,Tanning,Other
+166,Tattooing,Other
+167,Taxi Complaint,Parking & Vehicles
+168,Taxi Compliment,Parking & Vehicles
+169,Taxi Licensee Complaint,Parking & Vehicles
+170,Taxi Report,Parking & Vehicles
+171,Tobacco Or Non-Tobacco Sale,Other
+172,Traffic,Streets & Sidewalks
+173,Traffic Signal Condition,Streets & Sidewalks
+174,Transfer Station Complaint,Other
+175,Trapping Pigeon,Other
+176,Tunnel Condition,Other
+177,Unleashed Dog,Other
+178,Unsanitary Animal Facility,Animals & Pests
+179,Unsanitary Animal Pvt Property,Animals & Pests
+180,Unsanitary Condition,Housing Conditions
+181,Unsanitary Pigeon Condition,Other
+182,Uprooted Stump,Other
+183,Urinating In Public,Public Safety & Conduct
+184,Vendor Enforcement,Consumer & Business
+185,Violation Of Park Rules,Trees & Parks
+186,Waste Water Treatment Plant,Sanitation & Litter
+187,Water Conservation,Water & Sewer
+188,Water Leak,Housing Conditions
+189,Water Maintenance,Water & Sewer
+190,Water Quality,Water & Sewer
+191,Water System,Water & Sewer
+192,Wayfinding,Other
+193,Window Guard,Other
+194,Wood Pile Remaining,Other
+195,X-Ray Machine/Equipment,Other
